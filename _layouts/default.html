@@ -1,17 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
-  {% include head.html %}
-  <body>
-        <div class="container">
-            {% include nav.html %}
-             <div class="content">
-                <section class="not-found">
-                    <h2 class="title">{{page.title}}</h2>
-                    {{content}}
-                </section>
-            </div>
-            {% include footer.html %}
-        </div>
-        <script src="/assets/js/site.js"></script>
-  </body>
+<html lang="{{ site.lang | default: 'en' }}">
+{% include head.html %}
+<body>
+    <a class="skip" href="#conteudo">Skip to content</a>
+    {% include nav.html %}
+    <main id="conteudo">
+        {{ content }}
+    </main>
+    {% include footer.html %}
+    {% if page.scripts %}{% for s in page.scripts %}<script src="{{ s | relative_url }}" defer></script>{% endfor %}{% endif %}
+</body>
 </html>

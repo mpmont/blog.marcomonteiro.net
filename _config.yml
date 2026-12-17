@@ -1,12 +1,31 @@
-title: Blog++
+title: Marco Monteiro — Blog
+description: Notes on web development, PHP, Linux and privacy, written since 2010 by Marco Monteiro.
+lang: en
 markdown: kramdown
-url: ""
+url: "https://blog.marcomonteiro.net"
 baseurl: ""
 
-# for atom feed
+# jekyll-seo-tag e jekyll-feed
 author:
-  name: Blog++
-  email: marco@marcomonteiro.net
+  name: Marco Monteiro
+  url: https://marcomonteiro.net/en/
+logo: /assets/img/android-chrome-512x512.png
+social:
+  name: Marco Monteiro
+  links:
+    - https://github.com/mpmont
+    - https://marcomonteiro.net
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "post"
+      image: /assets/img/og.png
+  - scope:
+      path: "_posts"
+    values:
+      layout: "post"
+      permalink: /post/:title/
 
 plugins:
   - jekyll-paginate
@@ -16,7 +35,6 @@ plugins:
   - jekyll-feed
 
 paginate_path: "/page:num/"
-
 paginate: 15
 
 collections_dir: all_collections
@@ -26,15 +44,4 @@ collections:
   projects:
     output: true
 
-defaults:
-  - scope:
-      path: ""
-    values:
-      layout: "post"
-  - scope:
-      path: "_posts"
-    values:
-      layout: "post"
-      permalink: /post/:title/
-
-exclude: ["sitemap.xml", "feed.xml", "LICENSE", "README.md"]
+exclude: ["LICENSE", "README.md", "Gemfile", "Gemfile.lock", "vendor", ".jekyll-cache"]

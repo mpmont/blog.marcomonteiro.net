@@ -1,7 +1,6 @@
 ---
-title: Web-developer & rider
-layout: about
-profile_pic_alt: ""
+title: Web developer & rider
+layout: page
 ---
 
 I've been working as a web-developer for 12 years. I first started as a Front-end developer, working with HTML, CSS and JavaScript. A guy has to start somewhere!
@@ -12,5 +11,4 @@ I also do loads of project managment stuff, on my full time job I'm the Lead Dev
 
 In my free time I love riding my mountain bike and my motorcycle, I also love video games but I don't get to play them as much these days.
 
-You can visit my personal website at: www.marcomonteiro.net. Thanks for stopping by muchacho!
-
+You can visit my personal website at [marcomonteiro.net](https://marcomonteiro.net/en/). Thanks for stopping by muchacho!

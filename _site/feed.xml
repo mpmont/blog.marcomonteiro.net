@@ -1,295 +1,585 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.1.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2020-12-05T15:38:36+00:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">Blog++</title><author><name>Blog++</name><email>marco@marcomonteiro.net</email></author><entry><title type="html">Manjaro a month after</title><link href="http://localhost:4000/post/manjaro-a-month-after/" rel="alternate" type="text/html" title="Manjaro a month after" /><published>2020-12-05T00:00:00+00:00</published><updated>2020-12-05T00:00:00+00:00</updated><id>http://localhost:4000/post/manjaro-a-month-after</id><content type="html" xml:base="http://localhost:4000/post/manjaro-a-month-after/">&lt;p&gt;One month ago I installed Manjaro on my Laptop. In it I installed all the production tools I have on my production machine where I run Pop!OS. Here’s what I found.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="3.10.0">Jekyll</generator><link href="https://blog.marcomonteiro.net/feed.xml" rel="self" type="application/atom+xml" /><link href="https://blog.marcomonteiro.net/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-17T15:12:49+00:00</updated><id>https://blog.marcomonteiro.net/feed.xml</id><title type="html">Marco Monteiro — Blog</title><subtitle>Notes on web development, PHP, Linux and privacy, written since 2010 by Marco Monteiro.</subtitle><author><name>Marco Monteiro</name></author><entry><title type="html">Leaving all mozilla projects</title><link href="https://blog.marcomonteiro.net/post/leaving-all-mozilla-projects/" rel="alternate" type="text/html" title="Leaving all mozilla projects" /><published>2025-03-05T00:00:00+00:00</published><updated>2025-03-05T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/leaving-all-mozilla-projects</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/leaving-all-mozilla-projects/"><![CDATA[<p>Recently, Mozilla introduced new terms of service for Firefox, which has sparked significant controversy within the tech community. The changes not only introduce new data usage permissions but also allow Mozilla to update these terms without explicit consent from users. After years of giving Mozilla the benefit of the doubt, this latest move feels like the final straw. This blog post delves into what has changed, why it matters, and the broader implications for Firefox users.</p>
 
-&lt;!--more--&gt;
+<!--more-->
 
-&lt;h2 id=&quot;installation&quot;&gt;Installation&lt;/h2&gt;
+<p><strong>What Changed in Firefox’s Terms of Service?</strong></p>
 
-&lt;p&gt;The installation process was really straight forward and really fast too.&lt;/p&gt;
+<p>On February 28th, Mozilla added terms of service to Firefox for the first time. Previously, the browser operated without formal terms, which in itself is unusual for a modern software product. The new terms grant Mozilla a non-exclusive, royalty-free, worldwide license to use any content you input into the browser. While Mozilla claims this is necessary for basic functionality—such as processing search queries and managing bookmarks—the vague wording of these terms raises concerns about the potential scope of data collection.</p>
 
-&lt;h2 id=&quot;desktop-environment&quot;&gt;Desktop Environment&lt;/h2&gt;
+<p><strong>Why These Changes Are Concerning</strong></p>
 
-&lt;p&gt;I opt-in for KDE. This was something that I changed a few months ago in my workflow, I moved from gnome into KDE. I even made a video recently about my KDE workflow. You can see it &lt;a href=&quot;https://www.youtube.com/watch?v=L7P3vVbQLfU&quot;&gt;here&lt;/a&gt;. The fact that the Manjaro team leaves the KDE environment almost untouched is quite good. They just made their own theme and icons and thats it. Other than that you get the latest and greatest from KDE. Love it!&lt;/p&gt;
+<p>Unlimited Data Access: The broad language in the new terms potentially gives Firefox access to everything you type and upload through the browser. This includes any content you interact with on websites or services accessed via Firefox.</p>
 
-&lt;h2 id=&quot;base-tools&quot;&gt;Base tools&lt;/h2&gt;
+<p>Automatic Acceptance of Updates: Mozilla can update these terms at any time without requiring explicit re-acceptance from users. Continued use of Firefox is taken as acceptance of any changes, which could lead to situations where users are unknowingly agreeing to new data practices.</p>
 
-&lt;p&gt;The base tools the distributions comes with are quite good, sure I installed a lot more things that I use on my day to day, but for normal usage you get a lot.&lt;/p&gt;
+<p>Termination Rights: Mozilla now reserves the right to terminate anyone’s access to Firefox “for any reason.” While it is unclear how they would enforce this, it introduces a restrictive clause not typical for open-source software.</p>
 
-&lt;h2 id=&quot;package-management-and-other-tools&quot;&gt;Package management and other tools&lt;/h2&gt;
+<p><strong>The AI Connection: Why Mozilla Might Be After Your Data</strong></p>
 
-&lt;h3 id=&quot;pacman&quot;&gt;Pacman&lt;/h3&gt;
+<p>Mozilla has expressed interest in developing open-source AI tools. AI requires large datasets to train on, and browsing data could be a valuable resource. The concern is that Mozilla might be setting the groundwork to either develop its own AI or sell data to third-party AI companies, potentially turning Firefox into a data collection tool.</p>
 
-&lt;p&gt;This was probably what I liked the most about Manjaro. I never works with pacman before, I always used apt distros. Pacman is for sure the best package manager that I ever used. Intuitive to use, fast and even the output you get during updates and stuff like that is pretty good.&lt;/p&gt;
+<p><strong>A History of Questionable Moves by Mozilla</strong></p>
 
-&lt;h3 id=&quot;pamac--aur&quot;&gt;Pamac &amp;amp; AUR&lt;/h3&gt;
+<p>This isn’t the first time Mozilla’s actions have raised eyebrows:</p>
 
-&lt;p&gt;Manjaro brings a AUR helper called Pamac, works amazing and also pretty intuitive and easy to use.&lt;/p&gt;
+<ul>
+  <li><i class="icon-angle-right"></i> Executive Raises Amid Decline: In 2023, the CEO received a 23% raise despite Firefox’s declining market share.</li>
+  <li><i class="icon-angle-right"></i> Privacy-Preserving Attribution: Mozilla previously pushed ad-tech features into Firefox without informing users.</li>
+  <li><i class="icon-angle-right"></i> Mr. Robot Extension Incident: Mozilla installed a “Mr. Robot” tie-in extension on Firefox without user consent, causing backlash.</li>
+</ul>
 
-&lt;h3 id=&quot;other-tools&quot;&gt;Other tools&lt;/h3&gt;
+<p><strong>Conclusion: Time to Move On from Firefox?</strong></p>
 
-&lt;p&gt;Manjaro doesn’t push you towards one container app environment like snap, appimage or flatpak. You can just activate the ones you want to use and just use whatever you want. It’s not really that intuitive to do, because its kinda hidden in the add/remove software app.&lt;/p&gt;
+<p>Given the new terms of service, the unclear motivations behind them, and Mozilla’s track record of questionable decisions, it might be time to consider alternatives. Browsers like LibreWolf, Mullvad, Waterfox, and others offer similar functionality without the baggage. If Mozilla’s direction continues down this path, even a switch to Chromium-based browsers might be a safer bet for privacy-conscious users.</p>]]></content><author><name>Marco Monteiro</name></author><category term="Mozilla" /><category term="Firefox" /><category term="open-source" /><category term="mozilla, firefox, opensource" /><summary type="html"><![CDATA[Mozilla introduced new terms of service for Firefox, which has sparked significant controversy within the tech community]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Artificial Intelligence in the EU what changed in February 2025</title><link href="https://blog.marcomonteiro.net/post/artificial-intelligence-in-the-EU-what-changed-in-february-2025/" rel="alternate" type="text/html" title="Artificial Intelligence in the EU what changed in February 2025" /><published>2025-02-28T00:00:00+00:00</published><updated>2025-02-28T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/artificial-intelligence-in-the-EU-what-changed-in-february-2025</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/artificial-intelligence-in-the-EU-what-changed-in-february-2025/"><![CDATA[<p>The European Union’s Artificial Intelligence (AI) regulation is advancing towards a safer and more transparent future, strengthening the protection of fundamental rights. As of February 2, 2025, new rules have come into effect to ensure AI is used ethically and in compliance with human rights. These changes mark a significant step in balancing innovation with responsibility, setting a precedent for global AI governance.</p>
 
-&lt;h3 id=&quot;the-addremove-software-app&quot;&gt;The add/remove software app&lt;/h3&gt;
+<!--more-->
 
-&lt;p&gt;This was probably what I liked less in the distribution. I think the Manjaro team should work on this app and just make it more like a store, something like PopOs did when they boroed the app from Elementary OS.&lt;/p&gt;
+<h3 id="key-changes">Key Changes:</h3>
 
-&lt;h2 id=&quot;final-thoughts&quot;&gt;Final thoughts&lt;/h2&gt;
+<h3 id="prohibition-of-abusive-practices"><strong>Prohibition of Abusive Practices</strong></h3>
+<p>One of the most notable aspects of the new AI regulation is the explicit prohibition of certain AI applications that pose ethical and privacy risks. The following practices are now banned:</p>
 
-&lt;p&gt;I need to actually format my main production machine at the start of 2021. I want to re-arrange my disks and the way I have things. Therefore I really consider moving from Pop!OS to Manjaro for 2021. I’ll keep you posted.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="linux, distro, security, pacman, manjaro, arch" /><summary type="html">One month ago I installed Manjaro on my Laptop. In it I installed all the production tools I have on my production machine where I run Pop!OS. Here’s what I found.</summary></entry><entry><title type="html">A week on Manjaro Linux</title><link href="http://localhost:4000/post/a-week-on-manjaro/" rel="alternate" type="text/html" title="A week on Manjaro Linux" /><published>2020-11-07T00:00:00+00:00</published><updated>2020-11-07T00:00:00+00:00</updated><id>http://localhost:4000/post/a-week-on-manjaro</id><content type="html" xml:base="http://localhost:4000/post/a-week-on-manjaro/">&lt;p&gt;Last week I installed Manjaro Linux on my laptop and since then I’ve been using it as I would my work machine, even though I still use my desktop as my primary machine.&lt;/p&gt;
+<ul>
+  <li><i class="icon-angle-right"></i> <strong>Emotional monitoring in the workplace</strong>: Employers can no longer use AI-driven sentiment analysis tools to assess employee emotions through facial expressions or voice patterns.</li>
+  <li><i class="icon-angle-right"></i> <strong>Psychological manipulation of online users</strong>: AI-powered algorithms designed to exploit user behavior or decision-making vulnerabilities for profit are now restricted.</li>
+  <li><i class="icon-angle-right"></i> <strong>Social scoring systems based on irrelevant data</strong>: Systems that rank individuals based on behavioral predictions unrelated to legal or economic activities are forbidden.</li>
+  <li><i class="icon-angle-right"></i> <strong>AI-based prediction of criminal behavior without solid justification</strong>: The use of AI in predictive policing must be evidence-based, ensuring that technology does not reinforce biases or lead to unfair profiling.</li>
+  <li><i class="icon-angle-right"></i> <strong>Facial recognition in public spaces without explicit authorization</strong>: The use of AI-powered biometric identification in public environments is only permitted under strict legal frameworks and oversight.</li>
+</ul>
 
-&lt;!--more --&gt;
+<h3 id="encouraging-innovation"><strong>Encouraging Innovation</strong></h3>
 
-&lt;p&gt;I made my USB stick and went with the KDE version of Manjaro. The installation worked like a charm, even the live USB worked incredible.&lt;/p&gt;
+<p>While imposing necessary restrictions, the EU is also keen on fostering AI advancements. The regulation includes measures to reduce bureaucratic obstacles for startups and companies investing in ethical AI development. Some initiatives include:</p>
+<ul>
+  <li><i class="icon-angle-right"></i>  <strong>AI sandboxes</strong>: Controlled environments where businesses can test AI solutions without immediate regulatory barriers.</li>
+  <li><i class="icon-angle-right"></i> <strong>Funding and grants</strong>: Financial incentives for companies that prioritize transparency, fairness, and security in AI design.</li>
+  <li><i class="icon-angle-right"></i> <strong>Harmonization of compliance frameworks</strong>: Reducing fragmentation by aligning AI regulations across EU member states to create a more predictable investment environment.</li>
+</ul>
 
-&lt;p&gt;Even thought I had my computer configured with my /home in another partition I decided to do a clean install and just format my home directory since if I end up installing it on my Desktop that’s what I’ll do.&lt;/p&gt;
+<h3 id="consequences-for-businesses"><strong>Consequences for Businesses</strong></h3>
 
-&lt;p&gt;After the install I updated the system, but a new version of Manjaro just came out, so I zero updates to do. I was not expeting that.&lt;/p&gt;
+<p>Non-compliance with the AI Act carries severe penalties, with fines reaching up to <strong>7% of global revenue</strong> for serious violations. Companies operating within the EU must implement robust risk assessment and mitigation strategies to:</p>
+<ul>
+  <li><i class="icon-angle-right"></i> Ensure AI models are <strong>transparent</strong> and explainable.</li>
+  <li><i class="icon-angle-right"></i> Maintain <strong>human oversight</strong> over high-risk AI applications.</li>
+  <li><i class="icon-angle-right"></i> Develop <strong>bias-detection</strong> mechanisms to prevent discriminatory outcomes.</li>
+</ul>
 
-&lt;p&gt;Then I started to tweak the KDE settings and most of all the “add/remove software” app, where you can configure how you wan your package manager to work.&lt;/p&gt;
+<p>The regulation also requires companies to document and report AI model decisions to facilitate regulatory audits and ensure accountability.</p>
 
-&lt;p&gt;I decided to enable pacman, AUR, flatpak and appImages.&lt;/p&gt;
+<h3 id="global-impact-and-future-trends"><strong>Global Impact and Future Trends</strong></h3>
 
-&lt;p&gt;Just a few momments later I started to install my software and adding my dotfiles from github.&lt;/p&gt;
+<p>The EU AI Act is expected to influence AI governance worldwide. Other jurisdictions, including the United States, Canada, and Japan, are closely monitoring its impact, potentially adopting similar regulatory measures. Additionally, discussions are ongoing to establish <strong>international AI ethics standards</strong> to ensure a harmonized approach to responsible AI deployment.</p>
 
-&lt;p&gt;First of all I was quite impressed with te amount of software available on pacman and AUR. I didn’t have to add any sources like ppa on debian. Everything was avaiable and I could install it with one click or via terminal.&lt;/p&gt;
+<p>This new framework demonstrates that AI can be both innovative and ethical. As professionals, it is essential that we stay up to date with these developments and ensure that AI solutions remain transparent and responsible.</p>]]></content><author><name>Marco Monteiro</name></author><category term="AI" /><category term="AIRegulation" /><category term="ArtificialIntelligence, AIRegulation, Innovation, ResponsibleTechnology, Europe, DigitalTransformation" /><summary type="html"><![CDATA[As of February 2, 2025, new rules have come into effect to ensure AI is used ethically and in compliance with human rights.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Array spreading and destructuring in PHP</title><link href="https://blog.marcomonteiro.net/post/array-spreading-and-destructuring-in-PHP/" rel="alternate" type="text/html" title="Array spreading and destructuring in PHP" /><published>2025-01-28T00:00:00+00:00</published><updated>2025-01-28T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/array-spreading-and-destructuring-in-PHP</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/array-spreading-and-destructuring-in-PHP/"><![CDATA[<p>PHP 7.4 introduced array spreading and destructuring, powerful features that simplify how we work with arrays. Let’s explore how to use these modern PHP features to write cleaner, more maintainable code.</p>
 
-&lt;p&gt;One basic example is docker and docker compose. Tools that I use everyday at work and at home. On debian based distros I had to read one or two pages of documentation to get them installed and working. On Manjaro?&lt;/p&gt;
+<!--more-->
 
-&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;$ sudo pacman -S docker docker-compose
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+<p>This is a simple example on how people tend to use arrays in their projects.</p>
 
-&lt;p&gt;That’s it!&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$person = [
+    'name' =&gt; 'John Doe',
+    'age' =&gt; 30,
+    'email' =&gt; 'john.doe@example.com',
+];
 
-&lt;p&gt;So far first impressions are looking really good. I’m impressed with the package manager, the speed of everything, even the KDE theme is impressive.&lt;/p&gt;
+$name = $person['name'];
+$age = $person['age'];
+$email = $person['email'];
+</code></pre></div></div>
 
-&lt;p&gt;Let’s see how it goes next week.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="linux, distro, security, pacman, manjaro, arch" /><summary type="html">Last week I installed Manjaro Linux on my laptop and since then I’ve been using it as I would my work machine, even though I still use my desktop as my primary machine.</summary></entry><entry><title type="html">Trying Manjaro Linux for a month</title><link href="http://localhost:4000/post/trying-manjaro-linux-for-a-month/" rel="alternate" type="text/html" title="Trying Manjaro Linux for a month" /><published>2020-10-29T00:00:00+00:00</published><updated>2020-10-29T00:00:00+00:00</updated><id>http://localhost:4000/post/trying-manjaro-linux-for-a-month</id><content type="html" xml:base="http://localhost:4000/post/trying-manjaro-linux-for-a-month/">&lt;p&gt;I’ve been a full time Linux user for the past 4 years. Until now, all I’ve used was Debian distributions. I never in my life even consider a Arch based distro because rolling release distros scared me.&lt;/p&gt;
+<p>This works, but it’s not the best way to do it. We can use array spreading and destructuring to make this code more readable and maintainable.</p>
 
-&lt;!--more--&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>[
+    'name' =&gt; $name,
+    'age' =&gt; $age,
+    'email' =&gt; $email,
+] = $person;
+</code></pre></div></div>
 
-&lt;p&gt;However, Manjaro Linux has been getting a lot of buzz in the last 2 or 3 years so I decided to try it out.&lt;/p&gt;
+<p>This will assign the values of the array to the variables. This is a very simple example, but it can be used in more complex scenarios.</p>
 
-&lt;p&gt;The first thing I did was join &lt;a href=&quot;https://reddit.com/r/ManjaroLinux&quot;&gt;r/ManjaroLinux&lt;/a&gt; and I lurked there for about a month or so. Never said anything during that time. Basically to see how many posts were about people saying that the system somehow broke.&lt;/p&gt;
+<p>Let’s see a more complex example and how you maybe doing it at the moment and how you can improve it using array spreading and destructuring.</p>
 
-&lt;p&gt;I then decided to make a post, &lt;a href=&quot;https://reddit.com/r/ManjaroLinux/comments/jj1kby/never_used_a_rolling_release_distribution/&quot;&gt;this one&lt;/a&gt; to be precise.&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>function hello($name, $age, $email) {
+    return "Hello, my name is $name and I'm $age years old. My email is $email.";
+}
 
-&lt;p&gt;On that thread I got some good people on both sides of the fence. Some said they run Manjaro as their daily driver and some said they used it mostly in a secondary machine.&lt;/p&gt;
+$person = [
+    'name' =&gt; 'John Doe',
+    'age' =&gt; 30,
+    'email' =&gt; 'john.doe@example.com',
+];
 
-&lt;p&gt;After that thread I decided to install Manjaro on my laptop. I normally don’t use my laptop to work from 9 to 5. But I have all the tools installed on it if I need that for some reason. I also use it for browsing, answering some emails and I’m writing this post on it right now (already on Manjaro).&lt;/p&gt;
+echo hello($person['name'], $person['age'], $person['email']);
+</code></pre></div></div>
 
-&lt;p&gt;My main concern was always stability, I always felt like Arch was mostly the beta testers in Linux, always living on the most recent software. However I found out that Manjaro even though its based on Arch, it doesn’t have the same release cycle.&lt;/p&gt;
+<p>This will work, but it’s not the best way to do it. We can use array spreading and destructuring to make this code more readable and maintainable.</p>
 
-&lt;p&gt;Here’s what’s actually happening:&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>echo hello(...$person);
+</code></pre></div></div>
 
-&lt;center&gt;
-   &lt;img style=&quot;display: inline-table;&quot; src=&quot;https://manjaro.org/img/features/repositories.png&quot; /&gt;
-&lt;/center&gt;
+<p>This will pass the values of the array as arguments to the function.</p>
 
-&lt;p&gt;My plan is to open my laptop everyday, update the system everytime there’s updates and see if during that month everything stays normal. After that month I’ll see if I like it better than the Debian based distros I’ve been using and see if I change or not.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="linux, distro, security, pacman, manjaro, arch" /><summary type="html">I’ve been a full time Linux user for the past 4 years. Until now, all I’ve used was Debian distributions. I never in my life even consider a Arch based distro because rolling release distros scared me.</summary></entry><entry><title type="html">Permanent Record from Edward Snowden</title><link href="http://localhost:4000/post/permanent-record-from-edward-snowden/" rel="alternate" type="text/html" title="Permanent Record from Edward Snowden" /><published>2020-10-02T00:00:00+01:00</published><updated>2020-10-02T00:00:00+01:00</updated><id>http://localhost:4000/post/permanent-record-from%20edward-snowden</id><content type="html" xml:base="http://localhost:4000/post/permanent-record-from-edward-snowden/">&lt;p&gt;Permanent Record is a 2019 autobiography by Edward Snowden, whose revelations sparked a global debate about surveillance. It was published on September 17, 2019, by Metropolitan Books, an imprint of Henry Holt and Company.&lt;/p&gt;
+<p>Very cool, right?</p>
 
-&lt;!--more--&gt;
+<p>One other thing I like to do is maybe add some conditions to the array spreading and destructuring. Let’s imagine I want to add some elements to the array, but only if the user has a specific role.</p>
 
-&lt;p&gt;In case you’ve been living under a rock and don’t know who Edward Snowden is then I don’t know what to tell you.&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$person = [
+    'name' =&gt; 'John Doe',
+    'age' =&gt; 30,
+    'email' =&gt; 'john.doe@example.com',
+    ...$user-&gt;role === 'admin' ? [
+        'permissions' =&gt; ['create', 'read', 'update', 'delete']
+    ] : [],
+];
+</code></pre></div></div>
 
-&lt;p&gt;Edward Snowden have been a hero of mine for a few years now, I really admire the courage it took from him to do what he did. Earlier this year to took uppon myself to listen to his book and my God, what a ride. The life this man is living is out of this world.&lt;/p&gt;
+<p>This will add the permissions to the array if the user has the role of admin.</p>
 
-&lt;p&gt;The book describes Snowden’s childhood as well as his tenure at the Central Intelligence Agency and National Security Agency and his motivations for the leaking of highly classified information in 2013 that revealed global surveillance programs. Snowden also discusses his views on authoritarianism, democracy and privacy. The writer Joshua Cohen is credited by Snowden for “helping to transform my rambling reminiscences and capsule manifestoes into a book.&lt;/p&gt;
+<p>These are just a few examples of how you can use array spreading and destructuring in PHP. I hope you found this useful and that you will start using these features in your projects.</p>]]></content><author><name>Marco Monteiro</name></author><category term="php" /><category term="modern-php" /><category term="webdev, php, modern-php" /><summary type="html"><![CDATA[How to properly use array spreading and destructuring in PHP.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">I identify as a never nester</title><link href="https://blog.marcomonteiro.net/post/I-identify-as-a-never-nester/" rel="alternate" type="text/html" title="I identify as a never nester" /><published>2022-12-22T00:00:00+00:00</published><updated>2022-12-22T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/I-identify-as-a-never-nester</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/I-identify-as-a-never-nester/"><![CDATA[<p>It is not uncommon for programmers to use indentation to organize and structure their code. This practice, known as “nesting,” helps to visually group related code blocks and make the overall structure of the code more clear and easy to understand. However I’ve started to addopt something called never nesting. So what is never nesting?</p>
 
-&lt;p&gt;If you really want to know more about im I advise you to read the book or listen to it like I did. If that’s not something that you’re incline to do, then just listen to these two podcasts when he was on Joe Rogan.&lt;/p&gt;
+<!--more-->
 
-&lt;iframe width=&quot;100%&quot; height=&quot;350&quot; src=&quot;https://www.youtube.com/embed/efs3QRr8LWw&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+<p>Here’s an example of some PHP code with some levels of nesting in it. To be precise it has 4 levels of nesting.</p>
 
-&lt;iframe width=&quot;100%&quot; height=&quot;350&quot; src=&quot;https://www.youtube.com/embed/_Rl82OQDoOc&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;</content><author><name>Marco Monteiro</name></author><category term="web privacy, security, standard, books" /><summary type="html">Permanent Record is a 2019 autobiography by Edward Snowden, whose revelations sparked a global debate about surveillance. It was published on September 17, 2019, by Metropolitan Books, an imprint of Henry Holt and Company.</summary></entry><entry><title type="html">How to improve your privacy 1.1 Whatsapp</title><link href="http://localhost:4000/post/improve-your-privacy-part-2/" rel="alternate" type="text/html" title="How to improve your privacy 1.1  Whatsapp" /><published>2020-09-26T00:00:00+01:00</published><updated>2020-09-26T00:00:00+01:00</updated><id>http://localhost:4000/post/improve-your-privacy-part-2</id><content type="html" xml:base="http://localhost:4000/post/improve-your-privacy-part-2/">&lt;p&gt;Whatsapp is one the most used chat apps, basically everyone uses it. Therefore, even if you don’t like it you’re kinda forced to use it if you want to stay in touch with friends and family. There’s a few setting that you might want to change to make it a bit more private.&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>function calculateSum($numbers) {
+  $sum = 0;
+  if (is_array($numbers)) {
+    foreach ($numbers as $number) {
+      if (is_numeric($number)) {
+        $sum += $number;
+      } else {
+        throw new Exception("Error: Non-numeric value found in array.");
+      }
+    }
+  } else {
+    throw new Exception("Error: Input is not an array.");
+  }
+  return $sum;
+}
+</code></pre></div></div>
 
-&lt;!--more--&gt;
+<p>This function takes an array of numbers as input and calculates the sum of all the numeric values in the array. It has three levels of nesting:</p>
 
-&lt;h3 style=&quot;font-weight: 400; font-size: 26px;&quot;&gt;&lt;strong&gt;&lt;u&gt; Understanding Whatsapp&lt;/u&gt;&lt;/strong&gt;&lt;/h3&gt;
+<p>1 The outermost level is the calculateSum function itself.</p>
 
-&lt;p&gt;Whatsapp is a part of the Facebook family, so that should be a huge red flag right there. However, since 2016 Whatsapp supports end-to-end encryption, that means that nobody on Facebook can read your messages. That’s a wonderful thing. However, Facebook can still access both phones in a conversation and mine some data about them. There’s actually nothing you can do about that besides stop using Whatsapp but that’s not the point.&lt;/p&gt;
+<p>2 The second level is the if statement that checks whether the input is an array.</p>
 
-&lt;h3 style=&quot;font-weight: 400; font-size: 26px;&quot;&gt;&lt;strong&gt;&lt;u&gt; Turn on two-factor authentication&lt;/u&gt;&lt;/strong&gt;&lt;/h3&gt;
+<p>3 The third level is the foreach loop that iterates over each element in the array.</p>
 
-&lt;p&gt;This is very important, if you want to secure your messages this should be enabled. Actually this should be enable everywhere you can.&lt;/p&gt;
+<p>4 The fourth level is the if statement inside the loop that checks whether each element is a numeric value.</p>
 
-&lt;p&gt;The normal way two-factor authentication would work is by sending you a code that would allow you to access the app. But with you opening the app on an average of 50 to 100 times a day that would be impractical. So instead Whatsapp will ask you for a pin every other time and if your phone has fingerprint reader you can make Whatsapp only available after that scan too.&lt;/p&gt;
+<p>Each level of nesting is indented to make the structure of the code more clear and easy to follow. <strong>Or is it?</strong></p>
 
-&lt;h3 style=&quot;font-weight: 400; font-size: 26px;&quot;&gt;&lt;strong&gt;&lt;u&gt; Turn off cloud backups&lt;/u&gt;&lt;/strong&gt;&lt;/h3&gt;
+<p>Basically with a <strong>never nesting</strong> concept everything that goes beond 3 levels should not exist. We basically have two ways of achieving this, we can use <strong>Extraction</strong> or <strong>Inversion</strong>.</p>
 
-&lt;p&gt;Sure cloud backups sound amazing, if you’re on Android you just connect to your Google Drive and you’re good to go. But there’s a catch. First you’re getting Whatsapp access to your Google Drive. Second the messages aren’t actually stored securely. This means, if your google account is hacked people will be able to see your messages.&lt;/p&gt;
+<h1 id="extraction-method">Extraction method</h1>
 
-&lt;h3 style=&quot;font-weight: 400; font-size: 26px;&quot;&gt;&lt;strong&gt;&lt;u&gt; Stop people ouside our contacts from seeing your info&lt;/u&gt;&lt;/strong&gt;&lt;/h3&gt;
+<p>With the extraction method basically we should create new functions to remove some the nesting. So with the same code we can do the following.</p>
 
-&lt;p&gt;Two things you need to turn off right now. First it’s your public profile the shows your information to everyone and can be mined at will. Second is stop people from outside your contact from adding you to group chats. This will stop those annoying spam messages we get from time to time.&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>function calculateSum($numbers) {
+  $sum = 0;
+  if (is_array($numbers)) {
+    foreach ($numbers as $number) {
+      $sum += isValidNumberSum($number);
+    }
+  } else {
+    throw new Exception("Error: Input is not an array.");
+  }
+  return $sum;
+}
 
-&lt;h3 style=&quot;font-weight: 400; font-size: 26px;&quot;&gt;&lt;strong&gt;&lt;u&gt; Stop using whatsapp and move to signal&lt;/u&gt;&lt;/strong&gt;&lt;/h3&gt;
+function isValidNumberSum($input) {
+  if (is_numeric($input)) {
+    return $input;
+  } else {
+    throw new Exception("Error: Non-numeric value found in array.");
+  }
+}
+</code></pre></div></div>
 
-&lt;p&gt;This is obviously impossible for most people. I know it is form me. I actually only know a few people that uses signal and I don’t know anyone that only uses it. But if you can do that, good for you, you just made it one step forward protecting your data.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="web privacy, security, standard" /><summary type="html">Whatsapp is one the most used chat apps, basically everyone uses it. Therefore, even if you don’t like it you’re kinda forced to use it if you want to stay in touch with friends and family. There’s a few setting that you might want to change to make it a bit more private.</summary></entry><entry><title type="html">How to improve your privacy 1.0</title><link href="http://localhost:4000/post/improve-your-privacy-part-1/" rel="alternate" type="text/html" title="How to improve your privacy 1.0" /><published>2020-09-19T00:00:00+01:00</published><updated>2020-09-19T00:00:00+01:00</updated><id>http://localhost:4000/post/improve-your-privacy-part-1</id><content type="html" xml:base="http://localhost:4000/post/improve-your-privacy-part-1/">&lt;p&gt;For the last 6 months or so I made it my mission to improve my privacy on the web. This article shows you what changes I made so far and what you can also do to protect yourself.&lt;/p&gt;
+<p>The isValidNumber function is a now a new function that encapsulates the is_numeric check. It returns true if the input is a numeric value, and throws an exception if it is not.</p>
 
-&lt;!--more--&gt;
+<p>You now have an extra function that can be used in other contexts and better yet, your initial function only goes 3 levels deep nesting.</p>
 
-&lt;h3 style=&quot;font-weight: 400; font-size: 26px;&quot;&gt;&lt;strong&gt;&lt;u&gt; Stop using google.com&lt;/u&gt;&lt;/strong&gt;&lt;/h3&gt;
+<h1 id="inversion">Inversion</h1>
 
-&lt;p&gt;One of the first changed I made was stop myself from using google.com. Google tracks everything you do on the web, all your searchs, but most of all, instead of giving you the results that are more relevant based on their SEO score, they give you the result that they think are best for you. This keeps you from seeing different ideas or even getting into websites that might make more sense to what you look for.&lt;/p&gt;
+<p>To rewrite the calculateSum function using an “inversion of control” concept, where it focuses on failure cases first and then the actual use of the function, we can use the following approach:</p>
 
-&lt;p&gt;I started using &lt;a href=&quot;https://duckduckgo.com/&quot;&gt;DuckDuckGo.com instead&lt;/a&gt;. They don’t track your searches, and most of all you get unbiased results outside the Filter Bubble. They are committed to unbiased search that’s never based on your search history. I even made DuckDuckGo my default search engine on my blog. Give it a go. :)&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>function calculateSum($numbers) {
+  if (!is_array($numbers)) {
+    throw new Exception("Error: Input is not an array.");
+  }
+  $sum = 0;
+  foreach ($numbers as $number) {
+    if (!is_numeric($number)) {
+      throw new Exception("Error: Non-numeric value found in array.");
+    }
+    $sum += $number;
+  }
+  return $sum;
+}
+</code></pre></div></div>
 
-&lt;h3 style=&quot;font-weight: 400; font-size: 26px;&quot;&gt;&lt;strong&gt;&lt;u&gt; Stop Using google Chrome&lt;/u&gt;&lt;/strong&gt;&lt;/h3&gt;
+<p>n this version of the function, the first thing we do is check whether the input is an array. If it is not, we throw an exception. This is an example of “failing fast,” as we are immediately handling and reporting an error condition rather than continuing to process the input.</p>
 
-&lt;p&gt;Google chrome has been my default browser for years now. Before that I used Firefox for a long time but I parted ways with it mostly because it was getting behind in features and it was way slower than Chrome.&lt;/p&gt;
+<p>Then, we iterate over each element in the array and check whether it is a numeric value. If it is not, we again throw an exception.</p>
 
-&lt;p&gt;However, for the same reason I stopped using google.com I thought it was time to give Firefox a try once more. Boy or boy was I impressed.&lt;/p&gt;
+<p>Finally, if all of the input values are valid, we calculate and return the sum of the numeric values in the array.</p>
 
-&lt;p&gt;Firefox is fast, it has all the feature I need in a browser for web-development that I do everyday and in it I installed a bunch of addons that helped further with my quest.&lt;/p&gt;
+<p>This approach allows us to handle and report errors as soon as they are detected, rather than waiting until the end of the function to check for errors. This can make the code more robust and easier to maintain, as it is clearer which conditions can cause the function to fail and how to handle those failures.</p>
 
-&lt;p&gt;&lt;br /&gt;&lt;br /&gt;&lt;/p&gt;
+<h1 id="combine-both-inversion-and-extraction">Combine both Inversion and Extraction</h1>
 
-&lt;p&gt;&lt;strong&gt;Firefox addons I installed realted to privacy.&lt;/strong&gt;&lt;/p&gt;
+<p>The best way of doing things is to combine both. And in this case you’ll end up with something like this:</p>
 
-&lt;p&gt;&lt;strong&gt;AdBlocker Ultimate&lt;/strong&gt;&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>function calculateSum($numbers) {
+  if (!is_array($numbers)) {
+    throw new Exception("Error: Input is not an array.");
+  }
+  $sum = 0;
+  foreach ($numbers as $number) {
+    $sum += isValidNumberSum($number);
+  }
+  return $sum;
+}
 
-&lt;p&gt;AdBlocker Ultimate is designed with a singular purpose: remove all ads so you can focus your attention on the content you want.&lt;/p&gt;
+function isValidNumberSum($input) {
+  if (!is_numeric($input)) {
+    throw new Exception("Error: Non-numeric value found in array.");
+  }
+  return $input;
+}
+</code></pre></div></div>
 
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
+<p>In this case we even went a step further and removed the else statement in our isValidNumberSum function, we just apply the same concept of validation first and return after.</p>
 
-&lt;p&gt;&lt;strong&gt;DuckDuckGo Privacy Essentials&lt;/strong&gt;&lt;/p&gt;
+<p>I’ve been adapting all my code to this approach and its way more redable because I know the start of any function is focussed on the errors and exceptions and the actual code will be in the end.</p>]]></content><author><name>Marco Monteiro</name></author><category term="linux" /><category term="webdev" /><category term="php" /><category term="sublime" /><category term="standards" /><category term="linux, webdev, php, sublime, standards" /><summary type="html"><![CDATA[How to better structure your code with less nesting]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">How to use LSP-intelephense in Sublime Text 4</title><link href="https://blog.marcomonteiro.net/post/how-to-use-lsp-intelephense-in-sublime-text-4/" rel="alternate" type="text/html" title="How to use LSP-intelephense in Sublime Text 4" /><published>2022-01-28T00:00:00+00:00</published><updated>2022-01-28T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/how-to-use-lsp-intelephense-in-sublime-text-4</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/how-to-use-lsp-intelephense-in-sublime-text-4/"><![CDATA[<p>Always wandered how to setup LSP-Intelephense in Sublime Text 4 so you can have propper validation and code completion? I got you covered.</p>
 
-&lt;p&gt;DuckDuckGo Privacy Essentials comes packed with best-in-class privacy essentials and makes browsing in Firefox even faster.&lt;/p&gt;
+<!--more-->
 
-&lt;p&gt;Escape Online Tracking — automatically block hidden third-party trackers we can find lurking on websites you visit, which stops the companies behind those trackers from collecting and selling your data.
-Search Privately — our private search engine comes built-in so you can search the Internet without being tracked.
-Enforce Encryption — force sites to use an encrypted (HTTPS) connection where available, protecting your data from prying eyes, like from unwanted snoopers and Internet service providers.
-Decode Privacy — each site you visit gets a Privacy Grade (A-F) so you can see how protected you are at a glance, and you can even dig into the details to see who we caught trying to track you.&lt;/p&gt;
+<p>There’s a few requirements to do this. First you need to install LSP globally in your machine. To do this you need to do the following:</p>
 
-&lt;p&gt;&lt;br /&gt;&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ cd ~/
+$ mkdir .phpactor
+$ cd .phpactor
+$ git clone git@github.com:phpactor/phpactor
+$ cd phpactor
+$ composer install
+$ cd /usr/local/bin
+$ sudo ln -s ~/.phpactor/phpactor/bin/phpactor phpactor
+</code></pre></div></div>
 
-&lt;p&gt;&lt;strong&gt;Firefox Multi-Account Containers (This is a must have)&lt;/strong&gt;&lt;/p&gt;
+<p>This will make phpactor avaiable globally. To do a small health check on the binary that you just installed go into a project you’re using. Phpactor works best when used with Composer, and is slightly better when used with Git.</p>
 
-&lt;p&gt;The Firefox Multi-Account Containers extension lets you carve out a separate box for each of your online lives – no more opening a different browser just to check your work email! Here is a quick video showing you how it works.&lt;/p&gt;
+<p>Check support using the status command:</p>
 
-&lt;p&gt;Under the hood, it separates website storage into tab-specific Containers. Cookies downloaded by one Container are not available to other Containers. With the Firefox Multi-Account Containers extension, you can…&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ phpactor status
+✔ Composer detected - faster class location and more features!
+✔ Git detected - enables faster refactorings in your repository scope!
+</code></pre></div></div>
 
-&lt;p&gt;Sign in to two different accounts on the same site for example, you could sign in to work email and home email in two different Container tabs. Keep different kinds of browsing far away from each other (for example, you might use one Container tab for managing your Checking Account and a different Container tab for searching for new songs by your favorite band).&lt;/p&gt;
+<p>You might get a different output saying tha there’s some config files missing, but that’s not a problem.</p>
 
-&lt;p&gt;Avoid leaving social-network footprints all over the web (for example, you could use a Container tab for signing in to a social network, and use a different tab for visiting online news sites, keeping your social identity separate from tracking scripts on news sites).&lt;/p&gt;
+<p>After this you need to install 3 sublime packages.</p>
 
-&lt;p&gt;Next time I’ll tell you all about the changes I made on my phone.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="web privacy, security, standard" /><summary type="html">For the last 6 months or so I made it my mission to improve my privacy on the web. This article shows you what changes I made so far and what you can also do to protect yourself.</summary></entry><entry><title type="html">Using the Codeigniter 4 standard on your projects with Sublime Text</title><link href="http://localhost:4000/post/using-codeigniter4-standard-on-your-projects-with-sublime-text/" rel="alternate" type="text/html" title="Using the Codeigniter 4 standard on your projects with Sublime Text" /><published>2020-09-01T00:00:00+01:00</published><updated>2020-09-01T00:00:00+01:00</updated><id>http://localhost:4000/post/using-codeigniter4-standard-on-your-projects-with-sublime-text</id><content type="html" xml:base="http://localhost:4000/post/using-codeigniter4-standard-on-your-projects-with-sublime-text/">&lt;p&gt;We moved to Codeigniter 4 for our new projects. Until now, we’ve using phpfmt so everyone in the team can use the same standard while coding.&lt;/p&gt;
+<ul>
+  <li><a href="https://packagecontrol.io/packages/LSP">LSP</a></li>
+  <li><a href="https://packagecontrol.io/packages/LSP-intelephense">LSP-intelephense</a></li>
+</ul>
 
-&lt;p&gt;However Codeigniter 4 has it’s own standard and it just makes sense for us to move to that new standard.&lt;/p&gt;
+<p>After that you need to restart sublime text.</p>
 
-&lt;p&gt;For this we need:&lt;/p&gt;
+<p>Configuration</p>
 
-&lt;ol&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/squizlabs/PHP_CodeSniffer/&quot;&gt;PHP_CodeSniffer&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/codeigniter4/coding-standard&quot;&gt;Codeigniter4-Standard&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://github.com/FriendsOfPhp/PHP-CS-Fixer&quot;&gt;PHP-CS-Fixer&lt;/a&gt;&lt;/li&gt;
-  &lt;li&gt;&lt;a href=&quot;https://packagecontrol.io/packages/Phpcs&quot;&gt;Sublime-phpcs&lt;/a&gt;&lt;/li&gt;
-&lt;/ol&gt;
+<p>Configure the intelephense language server by accessing Preferences &gt; Package Settings &gt; LSP &gt; Servers &gt; LSP-intelephense.</p>
 
-&lt;p&gt;There’s a few ways we can go about this, but since this was something that we actually need to use on a bunch of projects I going with installing all this globally.&lt;/p&gt;
+<p>Also in your Preferences &gt; Package Settings &gt; LSP</p>
 
-&lt;h3 id=&quot;1-php-code-sniffer&quot;&gt;&lt;strong&gt;1. PHP Code Sniffer&lt;/strong&gt;&lt;/h3&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>// Settings in here override those in "LSP/LSP.sublime-settings"
+{
+    "clients": {
+        "phpactor": {
+            "enabled": true,
+            "command": ["/usr/local/bin/phpactor", "language-server"],
+            "selector": "source.php"
+        }
+    }
+}
+</code></pre></div></div>
 
-&lt;p&gt;PHP_CodeSniffer requires PHP version 5.4.0 or greater, although individual sniffs may have additional requirements such as external applications and scripts. See the Configuration Options manual page for a list of these requirements.&lt;/p&gt;
+<p>Now play with the settings to your needs.</p>]]></content><author><name>Marco Monteiro</name></author><category term="linux" /><category term="webdev" /><category term="php" /><category term="sublime" /><category term="LSP-intelephense" /><category term="linux, webdev, php, sublime, LSP-intelephense" /><summary type="html"><![CDATA[PHP support for Sublime's LSP plugin provided through intelephense.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Linux not reading the /etc/hosts file</title><link href="https://blog.marcomonteiro.net/post/manjaro-linux-not-reading-hosts-file/" rel="alternate" type="text/html" title="Linux not reading the /etc/hosts file" /><published>2021-12-21T00:00:00+00:00</published><updated>2021-12-21T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/manjaro-linux-not-reading-hosts-file</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/manjaro-linux-not-reading-hosts-file/"><![CDATA[<p>This week I restarted my laptop. That does not happen too often. Mostly when I let the batery run out for some reason. So when I got back into the system I ran into a weird one. My /etc/hosts file was not being read.</p>
 
-&lt;p&gt;If you’re using PHP_CodeSniffer as part of a team, or you’re running it on a CI server, you may want to configure your project’s settings using a configuration file.&lt;/p&gt;
+<!--more-->
 
-&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;$ composer global require &quot;squizlabs/php_codesniffer=*&quot;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+<p>Let’s say I did:</p>
 
-&lt;h3 id=&quot;2-codeigniter-4---coding-standard&quot;&gt;&lt;strong&gt;2. Codeigniter 4 - Coding Standard&lt;/strong&gt;&lt;/h3&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ ping localhost
+</code></pre></div></div>
 
-&lt;p&gt;Using composer this can also be installed globally.&lt;/p&gt;
+<p>Everything was working out as it should. However I had quite a few more host rules there. like</p>
 
-&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;$ composer global require codeigniter4/codeigniter4-standard
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>127.0.0.1    foo.loc
+</code></pre></div></div>
 
-&lt;h3 id=&quot;3-php-cs-fixer&quot;&gt;&lt;strong&gt;3. PHP CS Fixer&lt;/strong&gt;&lt;/h3&gt;
+<p>However when I tried to ping foo.loc it was not working at all. Tried to flush my DNS cache and nothing was working. Then I ran into a post on stackoverflow that did the following solution was to edit /etc/nsswitch.conf file (you may use command sudo vim /etc/nsswitch.conf). I’ve changed line:</p>
 
-&lt;p&gt;To install PHP CS Fixer, install Composer and issue the following command:&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>hosts:          files mdns4_minimal [NOTFOUND=return] dns
+</code></pre></div></div>
 
-&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;$ composer global require friendsofphp/php-cs-fixer
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+<p>to:</p>
 
-&lt;p&gt;Then make sure you have the global Composer binaries directory in your PATH. This directory is platform-dependent, see Composer documentation for details. Example for some Unix systems:&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>hosts:          dns files mdns4_minimal [NOTFOUND=return]
+</code></pre></div></div>
 
-&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;$ export PATH=&quot;$PATH:$HOME/.composer/vendor/bin&quot;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+<p>and now it is working as expected!</p>
 
-&lt;h3 id=&quot;4-sublime-phpcs-package&quot;&gt;&lt;strong&gt;4. Sublime-phpcs package&lt;/strong&gt;&lt;/h3&gt;
+<p>I hope this helps anyone that comes accross the same problem.</p>]]></content><author><name>Marco Monteiro</name></author><category term="linux" /><category term="webdev" /><category term="manjaro" /><category term="arch" /><category term="linux, webdev, manjaro, arch" /><summary type="html"><![CDATA[In one of my distros last update my hosts file was not being interpreted anymore]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">From Sublime Text 3 to Visual Studio Code</title><link href="https://blog.marcomonteiro.net/post/from-sublime-text-to-vscode/" rel="alternate" type="text/html" title="From Sublime Text 3 to Visual Studio Code" /><published>2021-03-10T00:00:00+00:00</published><updated>2021-03-10T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/from-sublime-text-to-vscode</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/from-sublime-text-to-vscode/"><![CDATA[<p>I’ve been a Sublime Text user since version 2. I was a early adopter of that version and used it for at least 9 years now. This month I decided to try something new and opt-in for visual studio code.</p>
 
-&lt;p&gt;Open your sublime text and install this package. After that you want to to open the user setting and change the following:&lt;/p&gt;
+<!--more-->
 
-&lt;p&gt;You should pay special attention to the following setting:&lt;/p&gt;
+<p>For the last month or so I’ve been learning a bit of Angular along my team. With it we decided to try vscode mostly for its intelisense features when working with JavaScript.</p>
 
-&lt;div class=&quot;language-plaintext highlighter-rouge&quot;&gt;&lt;div class=&quot;highlight&quot;&gt;&lt;pre class=&quot;highlight&quot;&gt;&lt;code&gt;&quot;phpcs_executable_path&quot;: &quot;/home/marco/.config/composer/vendor/squizlabs/php_codesniffer/bin/phpcs&quot;,
-&quot;phpcs_additional_args&quot;: {
-    &quot;--standard&quot;: &quot;/home/marco/.config/composer/vendor/codeigniter4/codeigniter4-standard/CodeIgniter4&quot;,
-    &quot;-n&quot;: &quot;&quot;
-},
-&quot;php_cs_fixer_executable_path&quot;: &quot;/home/marco/.config/composer/vendor/friendsofphp/php-cs-fixer/php-cs-fixer&quot;,
-&quot;phpcbf_executable_path&quot;: &quot;/home/marco/.config/composer/vendor/squizlabs/php_codesniffer/bin/phpcbf&quot;,
-&quot;phpcbf_additional_args&quot;: {
-    &quot;--standard&quot;: &quot;/home/marco/.config/composer/vendor/codeigniter4/codeigniter4-standard/CodeIgniter4&quot;,
-    &quot;-n&quot;: &quot;&quot;
-},
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/div&gt;
+<p>At first I didn’t like it that much, but then I started to fidle with it and it grew on me. Then if I was to move to it full time I had to make it behave well with our team standards, regarding code standards and stuff like that. <strong>Here’s what I did.</strong></p>
 
-&lt;p&gt;The paths should be the ones you have on your system. I’m on linux, so the composer installed globally are in my .config. If you’re on windows or mac your paths might differ.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="blog,codeigniter 4, standard" /><summary type="html">We moved to Codeigniter 4 for our new projects. Until now, we’ve using phpfmt so everyone in the team can use the same standard while coding.</summary></entry><entry><title type="html">Moved my blog to jekyll and hosting it on github</title><link href="http://localhost:4000/post/moved-my-blog-to-jekyll-hosted-in-github/" rel="alternate" type="text/html" title="Moved my blog to jekyll and hosting it on github" /><published>2020-08-22T00:00:00+01:00</published><updated>2020-08-22T00:00:00+01:00</updated><id>http://localhost:4000/post/moved-my-blog-to-jekyll-hosted-in-github</id><content type="html" xml:base="http://localhost:4000/post/moved-my-blog-to-jekyll-hosted-in-github/">&lt;p&gt;I had my blog on wardrobe and using a normal shared hosting for a long time. Worked out great for my blog and website. However later I’ve been playing more and more with static website generators and see what can be done with them.&lt;/p&gt;
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Look and Feel</u></strong></h3>
 
-&lt;p&gt;With that in mind I decided to move both my website and blog to github hosting, for freeI might say and just use Jekyll to generate the static websites that I need.&lt;/p&gt;
+<p>I used the same exact theme on sublime and font for a few years. It takes quite a while for me to change that.</p>
 
-&lt;p&gt;The blog is really fast now, and everything works exactly like I want it.&lt;/p&gt;
+<p>The theme I use is called <strong>Material Theme</strong>. You can find the link <a href="https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme">here</a>. You can install that with just one line.</p>
 
-&lt;p&gt;I even used duckduckgo for the search functionality and it works amazing and with that I’m even supporting a really cool project.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="blog,2020" /><summary type="html">I had my blog on wardrobe and using a normal shared hosting for a long time. Worked out great for my blog and website. However later I’ve been playing more and more with static website generators and see what can be done with them.</summary></entry><entry><title type="html">How to setup Codeigniter 4</title><link href="http://localhost:4000/post/how-to-setup-codeigniter-4/" rel="alternate" type="text/html" title="How to setup Codeigniter 4" /><published>2020-07-04T00:00:00+01:00</published><updated>2020-07-04T00:00:00+01:00</updated><id>http://localhost:4000/post/how-to-setup-codeigniter-4</id><content type="html" xml:base="http://localhost:4000/post/how-to-setup-codeigniter-4/">&lt;p&gt;I started a brand new &lt;a href=&quot;https://www.youtube.com/channel/UC9HQjernJPHN-RoKMwtYQ4w&quot;&gt;youtube channel&lt;/a&gt;. It’s called &lt;a href=&quot;https://www.youtube.com/channel/UC9HQjernJPHN-RoKMwtYQ4w&quot;&gt;TIL Things&lt;/a&gt;. As in Today I Learned Things. The idea is to share kinda the same thing I normally do here but in a video format.&lt;/p&gt;
+<p>Launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter.</p>
 
-&lt;p&gt;To start things, I decided to do a video series about Codeigniter 4, from how to install it, how it works and building a small blog application with it.&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ext install Equinusocio.vsc-material-theme
+</code></pre></div></div>
 
-&lt;!--more--&gt;
+<p>With it I also installed the propper icons for the material theme, <a href="https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme">Material Icon Theme</a>.</p>
 
-&lt;p&gt;Here’s the first video. I hope you can enjoy it and if you do please consider liking and subscribing.&lt;/p&gt;
+<p>Launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter.</p>
 
-&lt;iframe width=&quot;100%&quot; height=&quot;400&quot; src=&quot;https://www.youtube.com/embed/tSdbT0GMEqU&quot; frameborder=&quot;0&quot; allow=&quot;accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture&quot; allowfullscreen=&quot;&quot;&gt;&lt;/iframe&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ext install PKief.material-icon-theme
+</code></pre></div></div>
 
-&lt;p&gt;All the code that will exist in these series will live in the following github repository.&lt;/p&gt;
+<p>Then I had to fix the problem with the wasted space on the sidebar. Vscode by default has this bar called activity bar, where you can go from file manager, to version control and your settings. I could just hide it but I didn’t want to have to use my mouse to hide and show that bar. Then I found and extension called <a href="https://marketplace.visualstudio.com/items?itemName=iocave.customize-ui">Costumize UI</a>. With it you can move that bar to the bottom part of your sidebar.</p>
 
-&lt;p&gt;&lt;a href=&quot;https://github.com/mpmont/ci4-screencasts&quot;&gt;Github&lt;/a&gt;&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="codeigniter 4, docker, linux, php,2020" /><summary type="html">I started a brand new youtube channel. It’s called TIL Things. As in Today I Learned Things. The idea is to share kinda the same thing I normally do here but in a video format.</summary></entry><entry><title type="html">My work setup - 2020 update</title><link href="http://localhost:4000/post/my-work-setup-2020-update/" rel="alternate" type="text/html" title="My work setup - 2020 update" /><published>2020-06-18T00:00:00+01:00</published><updated>2020-06-18T00:00:00+01:00</updated><id>http://localhost:4000/post/my-work-setup-2020-update</id><content type="html" xml:base="http://localhost:4000/post/my-work-setup-2020-update/">&lt;p&gt;It’s mid 2020, Ubuntu has a new LTS release and with it its time to try a few things and actually update. As you know I’m now using Pop!OS a distro based on Ubuntu. I already wrote an entire blog post about it. Now I’m going to show you the actual tools I use at the moment.&lt;/p&gt;
+<p><img src="https://raw.githubusercontent.com/iocave/customize-ui/master/screenshot.png" alt="Costumize UI" /></p>
 
-&lt;!--more--&gt;
+<p>This was gold, because now I can just toggle the sidebar with ctrl+b and this bar goes along with it.</p>
 
-&lt;h3 id=&quot;operating-system&quot;&gt;&lt;strong&gt;OPERATING SYSTEM&lt;/strong&gt;&lt;/h3&gt;
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>PHP Development</u></strong></h3>
 
-&lt;p&gt;&lt;a href=&quot;https://pop.system76.com/&quot;&gt;Pop!OS&lt;/a&gt; is designed for fast navigation, easy workspace organization, and fluid, convenient workflow. Your operating system should encourage discovery, not obstruct it. It uses gnome by default and that’s what I use.&lt;/p&gt;
+<p>After this step my install of vscode looks exactly like sublime text 3 and the transition was going good.</p>
 
-&lt;p&gt;Here’s the look of it when I load it.&lt;/p&gt;
+<p>Then I needed to install some extensions more towards the PHP development than.</p>
 
-&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/mXV0OZx.png&quot; alt=&quot;Desktop&quot; /&gt;&lt;/p&gt;
+<p>First installed the PHPDoc Comment this helps with writing documentation for your code.</p>
 
-&lt;p&gt;Here’s the theme and icons that I’m using.&lt;/p&gt;
+<p>Launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter.</p>
 
-&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/WDLwzXl.png&quot; alt=&quot;neofetch&quot; /&gt;&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ext install rexshi.phpdoc-comment-vscode-plugin
+</code></pre></div></div>
 
-&lt;h3 id=&quot;terminal-emulator&quot;&gt;&lt;strong&gt;TERMINAL EMULATOR&lt;/strong&gt;&lt;/h3&gt;
+<p><img src="https://raw.githubusercontent.com/shishirui/phpdoc-comment-vscode-plugin/master/images/preview.gif" alt="Dockblocker" /></p>
 
-&lt;p&gt;As you can see from that neofech print, I’m now using &lt;a href=&quot;https://github.com/alacritty/alacritty&quot;&gt;Alacritty&lt;/a&gt;, I’ve been a long term terminator user, but ever since I discovered Alacritty I never went back.&lt;/p&gt;
+<p>Then the main reason we moved to vscode. It’s called <a href="https://marketplace.visualstudio.com/items?itemName=bmewburn.vscode-intelephense-client">PHP Intelephense</a>. This is PHP code intelligence for Visual Studio Code. Intelephense is a high performance PHP language server packed full of essential features for productive PHP development.</p>
 
-&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/ABbhg8a.png&quot; alt=&quot;Alacritty&quot; /&gt;&lt;/p&gt;
+<p>Launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter.</p>
 
-&lt;p&gt;Alacritty is a terminal emulator with a strong focus on simplicity and performance. With such a strong focus on performance, included features are carefully considered and you can always expect Alacritty to be blazingly fast. By making sane choices for defaults, Alacritty requires no additional setup. However, it does allow configuration of many aspects of the terminal.&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>ext install bmewburn.vscode-intelephense-client
+</code></pre></div></div>
 
-&lt;p&gt;The software is considered to be at a beta level of readiness – there are a few missing features and bugs to be fixed, but it is already used by many as a daily driver, Including me.&lt;/p&gt;
+<p>In our team are using PHPfmt for our PHP projects and this is something that we absolutely needed to continue using with the same settings. This is very important so can maintain the same file formats on any project we open and use.</p>
 
-&lt;h3 id=&quot;text-editor&quot;&gt;&lt;strong&gt;TEXT EDITOR&lt;/strong&gt;&lt;/h3&gt;
+<p>After this I changed a bunch of settings in the editor to suit my needs. Here’s my complete settings.json file.</p>
 
-&lt;p&gt;Yes I’m still using &lt;a href=&quot;https://www.sublimetext.com/&quot;&gt;Sublime Text 3&lt;/a&gt; and I don’t plan on changing that. However, when I need to use a terminal based text editor I’m actually using Micro. &lt;a href=&quot;https://micro-editor.github.io&quot;&gt;Micro&lt;/a&gt; is easy to use ans it’s number one feature is being easy to install (it’s just a static binary with no dependencies) and easy to use.&lt;/p&gt;
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Complete settings</u></strong></h3>
 
-&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/qDwzk0n.png&quot; alt=&quot;Sublime and micro&quot; /&gt;&lt;/p&gt;
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>{
+    "editor.fontFamily": "'M+ 1mn light', 'Droid Sans Mono', 'monospace', monospace, 'Droid Sans Fallback'",
+    "editor.minimap.enabled": false,
+    "php.executablePath": "/usr/bin/php7",
+    "workbench.colorTheme": "Material Theme",
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.cursorBlinking": "smooth",
+    "files.exclude": {
+        "*.exe": true,
+        "*.pyo": true,
+        "**/.pyc": true
+    },
+    "editor.rulers": [
+        80,
+        120
+    ],
+    "diffEditor.wordWrap": "on",
+    "phpfmt.php_bin": "/usr/bin/php7",
+    "phpfmt.passes": [
+        "ConvertOpenTagWithEcho",
+        "PrettyPrintDocBlocks",
+        "ReturnNull",
+        "OnlyOrderUseClauses"
+    ],
+    "editor.formatOnSave": true,
+    "[php]": {
+        "editor.defaultFormatter": "kokororin.vscode-phpfmt"
+    },
+    "editor.lineHeight": 24,
+    "composer.executablePath": "/usr/local/bin/composer",
+    "gitlens.hovers.currentLine.over": "line",
+    "gitlens.currentLine.enabled": false,
+    "gitlens.codeLens.enabled": false,
+    "gitlens.statusBar.enabled": false,
+    "gitlens.hovers.enabled": false,
+    "gitlens.blame.toggleMode": "window",
+    "gitlens.changes.toggleMode": "window",
+    "grunt.autoDetect": "off",
+    "editor.wordWrap": "on",
+    "customizeUI.stylesheet": {
+        "workbench.useExperimentalGridLayout": true
+    },
+    "editor.multiCursorModifier": "ctrlCmd",
+    "customizeUI.activityBar": "bottom",
+    "window.zoomLevel": 2,
+    "editor.fontSize": 15,
+    "editor.folding": false,
+    "editor.glyphMargin": false,
+}
+</code></pre></div></div>]]></content><author><name>Marco Monteiro</name></author><category term="linux" /><category term="webdev" /><category term="php" /><category term="editor" /><category term="sublime" /><category term="vscode" /><category term="linux, webdev, php, editor, sublime, vscode" /><summary type="html"><![CDATA[Recently I've been learning a bit of Angular, and with I tried vscode due to its intelisense properties.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Protecting your home network from ads and some telemetry</title><link href="https://blog.marcomonteiro.net/post/protecting-your-home-network-from-ads-and-some-telemetry/" rel="alternate" type="text/html" title="Protecting your home network from ads and some telemetry" /><published>2021-02-21T00:00:00+00:00</published><updated>2021-02-21T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/protecting-your-home-network-from-ads-and-some-telemetry</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/protecting-your-home-network-from-ads-and-some-telemetry/"><![CDATA[<p>Recently I've been very interested in this project called Pi-hole. Where you can basically filter all the requests your devices do in your network and just block some undesired behaviours that can occur in your network.</p>
 
-&lt;p&gt;Uses a simple json format to configure your options and rebind keys to your liking. If you need more power, you can use Lua to configure the editor further.&lt;/p&gt;
+<!--more-->
 
-&lt;h3 id=&quot;shell&quot;&gt;&lt;strong&gt;SHELL&lt;/strong&gt;&lt;/h3&gt;
+<p>With Pi-hole you'll get this set of features:</p>
 
-&lt;p&gt;I’ve been a ZSH user for so long, used it for probably 6 years. However at the start of this year and started to try something new. The one I ended up with was fish. And then I obviously installed oh-my-fish. &lt;a href=&quot;https://fishshell.com/&quot;&gt;Fish&lt;/a&gt; is a smart and user-friendly command line shell for Linux, macOS, and the rest of the family.&lt;/p&gt;
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Network-wide protection</u></strong></h3>
 
-&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/VPaI1c1.png&quot; alt=&quot;A simple LS&quot; /&gt;&lt;/p&gt;
+<p>Instead of browser plugins or other software on each computer, install Pi-hole in one place and your entire network is protected.</p>
 
-&lt;h3 id=&quot;dot-files&quot;&gt;&lt;strong&gt;.DOT FILES&lt;/strong&gt;&lt;/h3&gt;
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Block in-app advertisements</u></strong></h3>
 
-&lt;p&gt;Want to take a look at my &lt;a href=&quot;https://github.com/mpmont/dotFiles&quot;&gt;dotfiles&lt;/a&gt;? Sure I have them all on my &lt;a href=&quot;https://github.com/mpmont/dotFiles&quot;&gt;github&lt;/a&gt;. Get on it.&lt;/p&gt;</content><author><name>Marco Monteiro</name></author><category term="alacritty, fish, linux, micro, popOS, shell, sublime text, work,2020" /><summary type="html">It’s mid 2020, Ubuntu has a new LTS release and with it its time to try a few things and actually update. As you know I’m now using Pop!OS a distro based on Ubuntu. I already wrote an entire blog post about it. Now I’m going to show you the actual tools I use at the moment.</summary></entry></feed>
+<p>Network-level blocking allows you to block ads in non-traditional places such as mobile apps and smart TVs, regardless of hardware or OS.</p>
+
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Improve network performance</u></strong></h3>
+
+<p>Since advertisements are blocked before they are downloaded, network performance is improved and will feel faster.</p>
+
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Monitor statistics</u></strong></h3>
+
+<p>Our Web interface offers control of your Pi-hole and a central place to view statistics. We also include an API for extending these stats. I wanted to re-utilize an old Raspberry Pi version 3 I had laying around that I haven’t used in a long time so here's the process. First, you'll need a Pi, a zero could work fine just make sure you have that, a case, a power brick and an SD card.</p>
+
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Setup the Raspberry Pi</u></strong></h3>
+
+<p>Head on to the Pi <a href="https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-os-32-bit">website</a> and download the latest version of the Pi software. You don't need a desktop environment for this so the lite version should suffice. Then you can use any tool to flash your SD card. Since I'm on Linux I used <a href="https://www.balena.io/etcher/">Balena Etcher</a> way easier than using dd. After this you want to open the boot folder in your SD card and create an empty file called SSH and we're ready to start.</p>
+
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Update your system</u></strong></h3>
+
+<p>Insert your SD card into your Pi and boot it up. Then you'll need to find your Pi IP address in your network. You can easily find this on your router. Once you've done that open up your terminal and access your Pi via SSH.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ ssh pi@youripaddresshere
+</code></pre></div></div>
+
+<p>This will ask you for a password and that will be raspberry by default. After this you might want to change the default password.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ passwd
+</code></pre></div></div>
+
+<p>Then enter your old password and your new password 2 times. To update your system just do the following:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ sudo apt update &amp;&amp; sudo apt upgrade
+</code></pre></div></div>
+
+<p>This might take a while. Once it's done you might need to check if you have curl installed and if not, install it.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ sudo apt install curl
+</code></pre></div></div>
+
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Install the Pi-hole software</u></strong></h3>
+
+<p>Here we take the easier route. One-Step Automated Install those who want to get started quickly and conveniently may install Pi-hole using the following command:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>curl -sSL https://install.pi-hole.net | bash
+</code></pre></div></div>
+
+<p>During the process of install you'll be asked a bunch of question, but my process was very straight forward. Just say yes to all the default options and you'll be fine. Once the process is complete, you'll be presented with your Pi-hole password. Make sure to save that somewhere. You can now access your Pi-hole admin panel by just typing the IP address of your pi in your browser.</p>
+
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Setup your Pi-hole so it can be used in your entire network</u></strong></h3>
+
+<p>There's two ways you can use the Pi-hole. You can use it in a per device choice. This way you basically should only go into the router to make sure your Pi always uses the same IP. The best way you can use the Pi-hole is to setup the system to be used by all the devices in your network, and that's what I did. To do that the next steps are different on every router so you might need to do some googling at this point, but here's what I have and what I did.</p>
+
+<p>Setup the IPv4 and IPv6 static IP. In my case these are my settings, you can find yours in your information tab on your Pi-hole admin panel.</p>
+
+<p>192.168.1.2 and 2001:818:xxxx::192:168:1:2 in my case.</p>
+
+<h3 style="font-weight: 400; font-size: 26px;"><strong><u>Huawei HS8247W (Smart Router 2) (Specific to my router)</u></strong></h3>
+
+<p><strong>Step 1</strong> Advanced settings -&gt; LAN -&gt; DHCP Settings Primary DNS Server: 192.168.1.2</p>
+
+<p><strong>Step 2</strong> Advanced Settings -&gt; IPv6 -&gt; DHCPv6 Server DNS LAN administrative origin: Static config Preffered DNS: 2001:818:xxxx::192:168:1:2</p>
+
+<p><strong>Step 3</strong> Advanced Settings -&gt; WAN Config -&gt; DNS Server configuration IPv4 / Origin: Personalized Primary DNS: 1.1.1.1 Secondary DNS: 1.0.0.1</p>
+
+<p><strong>Step 4</strong> Advanced Settings -&gt; WAN Config -&gt; DNS IPv6 Server configuration / Origin: Personalized / Primary DNS: 2606:4700:4700::1111 / Secondary DNS: 2606:4700:4700::1001</p>
+
+<p>That's it, now always leave your Raspberry Pi on and you'll be fine. If your internet connection goes out for some reason, just make sure your cat didn't disconnect the Pi.</p>]]></content><author><name>Marco Monteiro</name></author><category term="linux" /><category term="raspberrypi" /><category term="security" /><category term="ads" /><category term="telemetry" /><category term="piHole" /><category term="linux, raspberrypi, security, ads, telemetry, piHole" /><summary type="html"><![CDATA[Recently I&#39;ve been very interested in this project called Pi-hole. Where you can basically filter all the requests your devices do in your network and just block some undesired behaviours that can occur in your network.]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Manjaro a month after</title><link href="https://blog.marcomonteiro.net/post/manjaro-a-month-after/" rel="alternate" type="text/html" title="Manjaro a month after" /><published>2020-12-05T00:00:00+00:00</published><updated>2020-12-05T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/manjaro-a-month-after</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/manjaro-a-month-after/"><![CDATA[<p>One month ago I installed Manjaro on my Laptop. In it I installed all the production tools I have on my production machine where I run Pop!OS. Here’s what I found.</p>
+
+<!--more-->
+
+<h2 id="installation">Installation</h2>
+
+<p>The installation process was really straight forward and really fast too.</p>
+
+<h2 id="desktop-environment">Desktop Environment</h2>
+
+<p>I opt-in for KDE. This was something that I changed a few months ago in my workflow, I moved from gnome into KDE. I even made a video recently about my KDE workflow. You can see it <a href="https://www.youtube.com/watch?v=L7P3vVbQLfU">here</a>. The fact that the Manjaro team leaves the KDE environment almost untouched is quite good. They just made their own theme and icons and thats it. Other than that you get the latest and greatest from KDE. Love it!</p>
+
+<h2 id="base-tools">Base tools</h2>
+
+<p>The base tools the distributions comes with are quite good, sure I installed a lot more things that I use on my day to day, but for normal usage you get a lot.</p>
+
+<h2 id="package-management-and-other-tools">Package management and other tools</h2>
+
+<h3 id="pacman">Pacman</h3>
+
+<p>This was probably what I liked the most about Manjaro. I never works with pacman before, I always used apt distros. Pacman is for sure the best package manager that I ever used. Intuitive to use, fast and even the output you get during updates and stuff like that is pretty good.</p>
+
+<h3 id="pamac--aur">Pamac &amp; AUR</h3>
+
+<p>Manjaro brings a AUR helper called Pamac, works amazing and also pretty intuitive and easy to use.</p>
+
+<h3 id="other-tools">Other tools</h3>
+
+<p>Manjaro doesn’t push you towards one container app environment like snap, appimage or flatpak. You can just activate the ones you want to use and just use whatever you want. It’s not really that intuitive to do, because its kinda hidden in the add/remove software app.</p>
+
+<h3 id="the-addremove-software-app">The add/remove software app</h3>
+
+<p>This was probably what I liked less in the distribution. I think the Manjaro team should work on this app and just make it more like a store, something like PopOs did when they boroed the app from Elementary OS.</p>
+
+<h2 id="final-thoughts">Final thoughts</h2>
+
+<p>I need to actually format my main production machine at the start of 2021. I want to re-arrange my disks and the way I have things. Therefore I really consider moving from Pop!OS to Manjaro for 2021. I’ll keep you posted.</p>]]></content><author><name>Marco Monteiro</name></author><category term="linux" /><category term="distro" /><category term="security" /><category term="pacman" /><category term="manjaro" /><category term="arch" /><category term="linux, distro, security, pacman, manjaro, arch" /><summary type="html"><![CDATA[On the month of November I will be testing the Manjaro distribution]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">A week on Manjaro Linux</title><link href="https://blog.marcomonteiro.net/post/a-week-on-manjaro/" rel="alternate" type="text/html" title="A week on Manjaro Linux" /><published>2020-11-07T00:00:00+00:00</published><updated>2020-11-07T00:00:00+00:00</updated><id>https://blog.marcomonteiro.net/post/a-week-on-manjaro</id><content type="html" xml:base="https://blog.marcomonteiro.net/post/a-week-on-manjaro/"><![CDATA[<p>Last week I installed Manjaro Linux on my laptop and since then I’ve been using it as I would my work machine, even though I still use my desktop as my primary machine.</p>
+
+<!--more -->
+
+<p>I made my USB stick and went with the KDE version of Manjaro. The installation worked like a charm, even the live USB worked incredible.</p>
+
+<p>Even thought I had my computer configured with my /home in another partition I decided to do a clean install and just format my home directory since if I end up installing it on my Desktop that’s what I’ll do.</p>
+
+<p>After the install I updated the system, but a new version of Manjaro just came out, so I zero updates to do. I was not expeting that.</p>
+
+<p>Then I started to tweak the KDE settings and most of all the “add/remove software” app, where you can configure how you wan your package manager to work.</p>
+
+<p>I decided to enable pacman, AUR, flatpak and appImages.</p>
+
+<p>Just a few momments later I started to install my software and adding my dotfiles from github.</p>
+
+<p>First of all I was quite impressed with te amount of software available on pacman and AUR. I didn’t have to add any sources like ppa on debian. Everything was avaiable and I could install it with one click or via terminal.</p>
+
+<p>One basic example is docker and docker compose. Tools that I use everyday at work and at home. On debian based distros I had to read one or two pages of documentation to get them installed and working. On Manjaro?</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ sudo pacman -S docker docker-compose
+</code></pre></div></div>
+
+<p>That’s it!</p>
+
+<p>So far first impressions are looking really good. I’m impressed with the package manager, the speed of everything, even the KDE theme is impressive.</p>
+
+<p>Let’s see how it goes next week.</p>]]></content><author><name>Marco Monteiro</name></author><category term="linux" /><category term="distro" /><category term="security" /><category term="pacman" /><category term="manjaro" /><category term="arch" /><category term="linux, distro, security, pacman, manjaro, arch" /><summary type="html"><![CDATA[On the month of November I will be testing the Manjaro distribution]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://blog.marcomonteiro.net/assets/img/og.png" /><media:content medium="image" url="https://blog.marcomonteiro.net/assets/img/og.png" xmlns:media="http://search.yahoo.com/mrss/" /></entry></feed>

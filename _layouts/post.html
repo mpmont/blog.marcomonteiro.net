@@ -1,43 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
-  {% include head.html %}
-  <body>
-    <div class="container">
-        <!-- nav -->
-        {% include nav.html %}
-        <div class="content">
-            <div id="scrollbubble"></div>
-            <section class="post">
-                <h2 class="flipboard-title title">{{page.title}}</h2>
-                <div class="date flipboard-date">{{ page.date | date: '%B %d, %Y' }} <i class="icon-user"></i> Written By {{page.author}}</div>
-                {{content}}
-                <ul id="tags" class="tags">
-                    {% if post %}
-                        {% assign categories = post.categories %}
-                    {% else %}
-                       {% assign categories = page.categories %}
-                    {% endif %}
-                    {% for category in categories %}
-                        <li><a href="#"><i class="icon-tag"></i> {{category}}</a></li>
-                        {% unless forloop.last %}&nbsp;{% endunless %}
-                    {% endfor %}
-                </ul>
-                <br>
-            </section>
-            <div id="tweet_it">
-                <a href="javascript:void(0)" id="tweet_compose_close" class="close_it">x</a>
-                <h4>Like it? Tweet it.</h4>
-                <p>"{{page.title}}" via <a href="http://twitter.com/marcogmonteiro">@marcogmonteiro</a><br>
-                    <a href="https://twitter.com/share" data-count="horizontal" data-count="none" data-related="marcogmonteiro" data-via="marcogmonteiro" class="twitter-share-button" data-lang="en">Tweet</a>
-                  <br>
-                </p>
-                <footer>
-                    <a href="https://twitter.com/marcogmonteiro" class="twitter-follow-button" data-show-screen-name="false" data-show-count="true" data-lang="en">Follow me!</a>
-                    <img class="avatar" src="https://www.gravatar.com/avatar/44a64ea13da9db6c694e9c26b191a0af?s=28">
-                </footer>
-            </div>
-            {% include footer.html %}
+---
+layout: default
+---
+{% assign palavras = content | strip_html | number_of_words %}
+{% assign minutos = palavras | divided_by: 220 | plus: 1 %}
+<article>
+    <header class="faixa f-violeta topo">
+        <div class="cab-meta">
+            <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time>
+            <span>{{ minutos }} min read</span>
         </div>
-        <script src="/assets/js/site.js"></script>
-  </body>
-</html>
+        <h1 class="titulo">{{ page.title }}</h1>
+        {% if page.description %}<p class="cab-desc">{{ page.description | strip_html }}</p>{% endif %}
+    </header>
+
+    <div class="faixa f-branco">
+        <div class="corpo">
+            <div class="prosa">
+                {{ content }}
+            </div>
+            <footer class="fim">
+                {% if page.categories.size > 0 %}
+                <ul class="tags" aria-label="Categories">
+                    {% for c in page.categories %}<li>{{ c }}</li>{% endfor %}
+                </ul>
+                {% endif %}
+                <p>Written by {{ page.author | default: 'Marco Monteiro' }}.</p>
+            </footer>
+        </div>
+    </div>
+</article>
+
+{% if page.previous or page.next %}
+<nav class="faixa f-menta" aria-label="More posts">
+    <div class="vizinhos">
+        {% if page.next %}
+        <a class="vizinho" href="{{ page.next.url | relative_url }}" rel="next">
+            <span>← Newer post</span>
+            <strong>{{ page.next.title }}</strong>
+        </a>
+        {% endif %}
+        {% if page.previous %}
+        <a class="vizinho seg" href="{{ page.previous.url | relative_url }}" rel="prev">
+            <span>Older post →</span>
+            <strong>{{ page.previous.title }}</strong>
+        </a>
+        {% endif %}
+    </div>
+</nav>
+{% endif %}
+
+<aside class="faixa f-amarelo">
+    <div class="chamada">
+        <p class="chamada-t">Something wrong with your software?</p>
+        <p>I help companies find out what is wrong with their software and fix it, and I train development teams.</p>
+        <div class="acoes">
+            <a class="btn btn-tinta" href="https://marcomonteiro.net/en/#contacto">Get in touch</a>
+            <a class="btn btn-linha" href="https://marcomonteiro.net/en/">marcomonteiro.net</a>
+        </div>
+    </div>
+</aside>

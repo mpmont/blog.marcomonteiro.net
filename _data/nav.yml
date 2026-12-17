@@ -1,5 +1,17 @@
+# Menu do blog. "ext: true" marca links para fora do blog.
 list:
   - title: Posts
-    url: ""
-  - title: • About
-    url: about
+    url: /
+  - title: Search
+    url: /search/
+  - title: About
+    url: /about.html
+  - title: Website
+    url: https://marcomonteiro.net/en/
+    ext: true
+  - title: Consulting
+    url: https://marcomonteiro.net/en/#consultoria
+    ext: true
+  - title: Contact
+    url: https://marcomonteiro.net/en/#contacto
+    ext: true

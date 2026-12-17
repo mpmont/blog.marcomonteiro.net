@@ -1,90 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <title>Blog++ | Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS</title>
-    <!--Meta Desc-->
-    <meta name="keywords" content="2020,apache,linux,mssql,php,sqlsrv,ubuntu"/>
-    <meta name="description" content="One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6"/>
-    <meta name="subject" content="Web development & Linux Stuff">
-    <meta name="copyright"content="Marco Monteiro">
-    <meta name="language" content="EN">
-    <meta name="robots" content="index,follow" />
-    <meta name="Classification" content="Blog">
-    <meta name="author" content="Marco Monteiro, marco@marcomonteiro.net">
-    <meta name="designer" content="marco@marcomonteiro.net">
-    <meta name="owner" content="Marco Monteiro">
-    <meta name="url" content="https://blog.marcomonteiro.net">
-    <meta name="identifier-URL" content="https://blog.marcomonteiro.net">
-    <meta name="coverage" content="Worldwide">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS | Marco Monteiro — Blog</title>
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS" />
+<meta name="author" content="Marco Monteiro" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6" />
+<meta name="twitter:description" property="og:description" content="One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6" />
+<link rel="canonical" href="https://blog.marcomonteiro.net/post/installing-sqlsrv-extension-for-php-7.2-on-ubuntu-18.04-lts/" />
+<meta property="og:url" content="https://blog.marcomonteiro.net/post/installing-sqlsrv-extension-for-php-7.2-on-ubuntu-18.04-lts/" />
+<meta property="og:site_name" content="Marco Monteiro — Blog" />
+<meta property="og:image" content="https://blog.marcomonteiro.net/assets/img/og.png" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2020-03-18T00:00:00+00:00" />
+<meta property="article:modified_time" content="2020-03-18T00:00:00+00:00" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://blog.marcomonteiro.net/assets/img/og.png" />
+<meta name="twitter:title" content="Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Marco Monteiro"},"dateModified":"2020-03-18T00:00:00+00:00","datePublished":"2020-03-18T00:00:00+00:00","description":"One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6","headline":"Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS","image":"https://blog.marcomonteiro.net/assets/img/og.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://blog.marcomonteiro.net/post/installing-sqlsrv-extension-for-php-7.2-on-ubuntu-18.04-lts/"},"publisher":{"@type":"Organization","logo":{"@type":"ImageObject","url":"https://blog.marcomonteiro.net/assets/img/android-chrome-512x512.png"},"name":"Marco Monteiro"},"url":"https://blog.marcomonteiro.net/post/installing-sqlsrv-extension-for-php-7.2-on-ubuntu-18.04-lts/"}</script>
+<!-- End Jekyll SEO tag -->
 
-    <!--Meta Facebook-->
-    <meta property="og:image" content="https://blog.marcomonteiro.net/assets/img/facebooklogo.jpg"/>
-    <meta property="og:title" content="Blog++ | Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS"/>
-    <meta property="og:description" content="One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6"/>
-    <meta property="og:url" content="https://blog.marcomonteiro.net"/>
-    <meta property="og:site_name" content="Blog++"/>
-    <meta property="og:type" content="blog"/>
-
-    <!--Meta Twitter-->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:site" content="@marcogmonteiro">
-    <meta name="twitter:title" content="Blog++ | Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS">
-    <meta name="twitter:description" content="One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6">
-    <meta name="twitter:creator" content="@marcogmonteiro">
-    <meta name="twitter:domain" content="blog.marcomonteiro.net">
-
-    <link rel="start" href="https://blog.marcomonteiro.net/" title="Marco Monteiro Blog">
-    <link rel="shortcut icon" href="/assets/img/favicon.ico">
-    <!-- Styles -->
-    <link href='https://fonts.googleapis.com/css?family=OFL+Sorts+Mill+Goudy+TT' rel='stylesheet' type='text/css'/>
-    <link href="https://netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/style.css" />
-    <link rel="stylesheet" href="/assets/css/github.css" />
-    <!--[if lt IE 9]>
-        <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-
-    <script src="https://code.jquery.com/jquery-1.10.1.min.js"></script>
+    <link type="application/atom+xml" rel="alternate" href="https://blog.marcomonteiro.net/feed.xml" title="Marco Monteiro — Blog" />
+    <meta name="theme-color" content="#4B3FC4" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/assets/img/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png" />
+    <link rel="preload" href="/assets/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/blog.css" />
 </head>
 
-  <body>
-    <div class="container">
-        <!-- nav -->
-        <header>
-    <h1><a href="https://blog.marcomonteiro.net">$blog++</a></h1>
-    <nav class="main">
-        <h1 class="mobile"><a href="https://blog.marcomonteiro.net">$blog++</a></h1>
-        <span class="mobile-trigger">
-            <a class="navicon-button x">
-                <div class="navicon"></div>
-            </a>
-        </span>
+<body>
+    <a class="skip" href="#conteudo">Skip to content</a>
+    <a class="marca" href="/" aria-label="Marco Monteiro, blog home"><span class="longo">Marco Monteiro<span>&nbsp;/&nbsp;</span></span>Blog</a>
+<nav class="nav" aria-label="Main">
+    <div class="nav-barra">
+        <!-- popover nativo: abre, fecha com Esc e com clique fora, sem JavaScript -->
+        <button class="menu-btn" type="button" popovertarget="menu" aria-controls="menu">
+            <span class="menu-ico" aria-hidden="true"><span></span><span></span><span></span></span>
+            Menu
+        </button>
+    </div>
+    <div class="menu" id="menu" popover>
+        <div class="menu-barra">
+            <a class="menu-marca" href="/">Blog</a>
+            <button class="menu-fechar" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+        </div>
         <ul>
             
                 
-                   <li><a href="/">Posts</a></li>
+                    
+                    
+                    
+                    <li><a href="/">Posts</a></li>
                 
             
                 
-                   <li><a href="/about">• About</a></li>
+                    
+                    
+                    
+                    <li><a href="/search/">Search</a></li>
                 
             
-            <li><a target="_blank" href="https://marcomonteiro.net">&bull; Website</a></li>
-            <li><a href="javascript:void(0)" id="search" class="search ir" title="Search">&bull; <i class="icon-search"></i> Search</a></li>
-            <div id="searchbar" style="display:none;">
-                <iframe src="https://duckduckgo.com/search.html?site=blog.marcomonteiro.net&prefill=Search" style="overflow:hidden;margin:0;padding:0;width:408px;height:40px;" frameborder="0"></iframe>
-            </div>
+                
+                    
+                    
+                    
+                    <li><a href="/about.html">About</a></li>
+                
+            
+                
+                    <li><a href="https://marcomonteiro.net/en/">Website<span class="ext" aria-hidden="true"> ↗</span></a></li>
+                
+            
+                
+                    <li><a href="https://marcomonteiro.net/en/#consultoria">Consulting<span class="ext" aria-hidden="true"> ↗</span></a></li>
+                
+            
+                
+                    <li><a href="https://marcomonteiro.net/en/#contacto">Contact<span class="ext" aria-hidden="true"> ↗</span></a></li>
+                
+            
         </ul>
-    </nav>
-</header>
-        <div class="content">
-            <div id="scrollbubble"></div>
-            <section class="post">
-                <h2 class="flipboard-title title">Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS</h2>
-                <div class="date flipboard-date">March 18, 2020 <i class="icon-user"></i> Written By Marco Monteiro</div>
+    </div>
+</nav>
+
+    <main id="conteudo">
+        
+
+<article>
+    <header class="faixa f-violeta topo">
+        <div class="cab-meta">
+            <time datetime="2020-03-18T00:00:00+00:00">March 18, 2020</time>
+            <span>4 min read</span>
+        </div>
+        <h1 class="titulo">Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS</h1>
+        <p class="cab-desc">One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6</p>
+    </header>
+
+    <div class="faixa f-branco">
+        <div class="corpo">
+            <div class="prosa">
                 <p>One of our windows servers got updated to a more recent version of windows and SQLServer. Until then I was using the msSQL extension and was still on PHP 5.6 on our intranet at work.</p>
 
 <p>Since this update I decided to upgrade our servers too and move to PHP 7.2 and obviously to the SQLsrv extension.</p>
@@ -127,59 +148,183 @@ sudo ln -s /etc/php/7.2/mods-available/pdo_sqlsrv.ini /etc/php/7.2/cli/conf.d/pd
 
 <p>That’s it!</p>
 
-                <ul id="tags" class="tags">
-                    
-                    
-                        <li><a href="#"><i class="icon-tag"></i> 2020</a></li>
-                        &nbsp;
-                    
-                        <li><a href="#"><i class="icon-tag"></i> apache</a></li>
-                        &nbsp;
-                    
-                        <li><a href="#"><i class="icon-tag"></i> linux</a></li>
-                        &nbsp;
-                    
-                        <li><a href="#"><i class="icon-tag"></i> mssql</a></li>
-                        &nbsp;
-                    
-                        <li><a href="#"><i class="icon-tag"></i> php</a></li>
-                        &nbsp;
-                    
-                        <li><a href="#"><i class="icon-tag"></i> sqlsrv</a></li>
-                        &nbsp;
-                    
-                        <li><a href="#"><i class="icon-tag"></i> ubuntu</a></li>
-                        &nbsp;
-                    
-                        <li><a href="#"><i class="icon-tag"></i> 2020</a></li>
-                        
-                    
-                </ul>
-                <br>
-            </section>
-            <div id="tweet_it">
-                <a href="javascript:void(0)" id="tweet_compose_close" class="close_it">x</a>
-                <h4>Like it? Tweet it.</h4>
-                <p>"Installing SQLsrv extension for PHP 7.2 on Ubuntu 18.04 LTS" via <a href="http://twitter.com/marcogmonteiro">@marcogmonteiro</a><br>
-                    <a href="https://twitter.com/share" data-count="horizontal" data-count="none" data-related="marcogmonteiro" data-via="marcogmonteiro" class="twitter-share-button" data-lang="en">Tweet</a>
-                  <br>
-                </p>
-                <footer>
-                    <a href="https://twitter.com/marcogmonteiro" class="twitter-follow-button" data-show-screen-name="false" data-show-count="true" data-lang="en">Follow me!</a>
-                    <img class="avatar" src="https://www.gravatar.com/avatar/44a64ea13da9db6c694e9c26b191a0af?s=28">
-                </footer>
+<hr />
+
+<h2 id="update-for-ubuntu-server-2004">Update for Ubuntu Server 20.04</h2>
+
+<p>Recently I needed to do this in a more recent version of Ubuntu Server, the lattest 20.04 LTS release. For this version there’s only a few tweaks that you need to do. The first one is to change the packages list from Microsoft to the correct version. So instead of using this:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo bash -c "curl -s https://packages.microsoft.com/config/ubuntu/18.04/prod.list &gt; /etc/apt/sources.list.d/mssql-release.list"
+</code></pre></div></div>
+
+<p>You should use:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo bash -c "curl -s https://packages.microsoft.com/config/ubuntu/20.04/prod.list &gt; /etc/apt/sources.list.d/mssql-release.list"
+</code></pre></div></div>
+
+<p>Then when installing the sqlsrv and pdo_sqlsrv now you need to specify a version, otherwise you’ll get the following error:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Notice: Trying to access array offset on value of type bool in PEAR/REST.php on line 187 PHP Notice: Trying to access array offset on value of type bool in /usr/share/php/PEAR/REST.php on line 187 No releases available for package "pecl.php.net/sqlsrv" install failed
+</code></pre></div></div>
+
+<p>To solve this head on to <a href="https://github.com/microsoft/msphpsql/releases">this page</a> to check what is the more recent version. For me it was 5.9.0. So you need to install it like so:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo pecl install sqlsrv-5.9.0
+sudo pecl install pdo_sqlsrv-5.9.0
+</code></pre></div></div>
+
+<p>To end this, the current version of PHP on Ubuntu Server 20.04 is 7.4, so all the symlinks should be created to the correct folder:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>sudo bash -c "echo extension=sqlsrv.so &gt; /etc/php/7.4/mods-available/sqlsrv.ini"
+sudo ln -s /etc/php/7.4/mods-available/sqlsrv.ini /etc/php/7.4/apache2/conf.d/sqlsrv.ini
+sudo ln -s /etc/php/7.4/mods-available/sqlsrv.ini /etc/php/7.4/cli/conf.d/sqlsrv.ini
+sudo bash -c "echo extension=pdo_sqlsrv.so &gt; /etc/php/7.4/mods-available/pdo_sqlsrv.ini"
+sudo ln -s /etc/php/7.4/mods-available/pdo_sqlsrv.ini /etc/php/7.4/apache2/conf.d/pdo_sqlsrv.ini
+sudo ln -s /etc/php/7.4/mods-available/pdo_sqlsrv.ini /etc/php/7.4/cli/conf.d/pdo_sqlsrv.ini
+</code></pre></div></div>
+
+<p>That’s it, this is everything that changed for Ubuntu Server 20.04.</p>
+
+<p>There was another quirk while I did this. I created the following script in the server to test my connection like so:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;?php
+
+$serverName = "1.1.1.1,1111"; //serverName\instanceName (your ip and port)
+
+// Since UID and PWD are not specified in the $connectionInfo array,
+// The connection will be attempted using Windows Authentication.
+$connectionInfo = array( "Database"=&gt;"databaseName", "UID"=&gt;"databaseUserName", "PWD"=&gt;"YourPassword#");
+$conn = sqlsrv_connect( $serverName, $connectionInfo);
+
+if( $conn ) {
+     echo "Connection established.&lt;br /&gt;";
+}else{
+     echo "Connection could not be established.&lt;br /&gt;";
+     die( print_r( sqlsrv_errors(), true));
+}
+
+?&gt;
+</code></pre></div></div>
+
+<p>While testing this I got the following error:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Connection could not be established.
+Array
+(
+[0] =&gt; Array
+    (
+        [0] =&gt; 08001
+        [SQLSTATE] =&gt; 08001
+        [1] =&gt; -1
+        [code] =&gt; -1
+        [2] =&gt; [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: [error:1425F102:SSL routines:ssl_choose_client_version:unsupported protocol]
+        [message] =&gt; [Microsoft][ODBC Driver 17 for SQL Server]SSL Provider: [error:1425F102:SSL routines:ssl_choose_client_version:unsupported protocol]
+    )
+
+[1] =&gt; Array
+    (
+        [0] =&gt; 08001
+        [SQLSTATE] =&gt; 08001
+        [1] =&gt; -1
+        [code] =&gt; -1
+        [2] =&gt; [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection
+        [message] =&gt; [Microsoft][ODBC Driver 17 for SQL Server]Client unable to establish connection
+    )
+)
+</code></pre></div></div>
+
+<p>So the first thing I did was installing the correct ODBC Driver in my windows server. That would be the ODBC Driver 17 for SQL Server. But this didn’t solve the issue. So I dig a bit further into that ssl issue and got had to do edit my /etc/ssl/openssl.cnf.</p>
+
+<p>Here’s what I did:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ cd /etc/ssl
+$ sudo cp openssl.cnf openssl.cnf.bak
+$ sudo nano openssl.cnf
+</code></pre></div></div>
+
+<p>First I made a backup of my original file, then I openned the openssl.cnf file in nano and did the following:</p>
+
+<p>1st line in the file added:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>openssl_conf = default_conf
+</code></pre></div></div>
+
+<p>End of file added:</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>[default_conf]
+ssl_conf = ssl_sect
+
+[ssl_sect]
+system_default = system_default_sect
+
+[system_default_sect]
+MinProtocol = TLSv1
+CipherString = DEFAULT@SECLEVEL=1
+</code></pre></div></div>
+
+<p>Not 100% sure why i had to restart apache2 for it to take effect, but I had to.</p>
+
+<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>$ systemctl restart apache2
+</code></pre></div></div>
+
+<p>Reloaded the test script and it works.</p>
+
+<p>Now I’m not really 100% sure if this compromises my security somehow. But this was all I had to do to be able to connect into an older version of SQLserver in a more recent version of Ubuntu 20.04.</p>
+
             </div>
-            <footer>
-    <br>
-    <p>
-        <a href="https://twitter.com/marcogmonteiro"><i class="icon-twitter"></i></a>
-        <a href="https://github.com/mpmont"><i class="icon-github-alt"></i></a>
-        <a href="/feed.xml"><i class="icon-rss"></i></a> © 2010 — 2020
-        <a href="http://marcomonteiro.net" target="_blank">Marco Monteiro</a>. All Rights Reserved. Powered by
-        <a href="https://jekyllrb.com/" target="_blank">Jekyll</a>
-    </p>
-</footer>
+            <footer class="fim">
+                
+                <ul class="tags" aria-label="Categories">
+                    <li>2020</li><li>apache</li><li>linux</li><li>mssql</li><li>php</li><li>sqlsrv</li><li>ubuntu</li><li>2020</li>
+                </ul>
+                
+                <p>Written by Marco Monteiro.</p>
+            </footer>
         </div>
-        <script src="/assets/js/site.js"></script>
-  </body>
+    </div>
+</article>
+
+
+<nav class="faixa f-menta" aria-label="More posts">
+    <div class="vizinhos">
+        
+        <a class="vizinho" href="/post/covid-19-made-us-more-productive/" rel="next">
+            <span>← Newer post</span>
+            <strong>Covid-19 made us more productive</strong>
+        </a>
+        
+        
+        <a class="vizinho seg" href="/post/codeigniter-4-snippets-for-sublime-text-is-here/" rel="prev">
+            <span>Older post →</span>
+            <strong>Codeigniter 4 snippets for sublime text is here</strong>
+        </a>
+        
+    </div>
+</nav>
+
+
+<aside class="faixa f-amarelo">
+    <div class="chamada">
+        <p class="chamada-t">Something wrong with your software?</p>
+        <p>I help companies find out what is wrong with their software and fix it, and I train development teams.</p>
+        <div class="acoes">
+            <a class="btn btn-tinta" href="https://marcomonteiro.net/en/#contacto">Get in touch</a>
+            <a class="btn btn-linha" href="https://marcomonteiro.net/en/">marcomonteiro.net</a>
+        </div>
+    </div>
+</aside>
+
+    </main>
+    <footer class="rodape">
+    <ul>
+        <li><a href="https://marcomonteiro.net/en/">marcomonteiro.net</a></li>
+        <li><a href="https://github.com/mpmont" rel="me">GitHub</a></li>
+        <li><a href="/feed.xml">RSS</a></li>
+    </ul>
+    <p>Privacy: this blog uses no cookies, analytics or third-party resources of its own. Some older posts embed videos or images hosted elsewhere.</p>
+    <p class="copy">© 2010–2026 Marco Monteiro. Built with Jekyll.</p>
+</footer>
+
+    
+</body>
 </html>

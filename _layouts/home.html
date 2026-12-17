@@ -1,0 +1,50 @@
+---
+layout: default
+---
+<header class="faixa f-violeta topo">
+    {% if paginator.page == 1 %}
+    <h1 class="titulo-blog">
+        <span class="sr">Blog</span>
+        <span aria-hidden="true"><span class="x x1" data-l="B"><span>B</span></span>lo<span class="x x2" data-l="g"><span>g</span></span></span>
+    </h1>
+    <p class="topo-lead">Notes on web development, PHP, Linux and privacy, written since 2010 by <a href="https://marcomonteiro.net/en/">Marco Monteiro</a>.</p>
+    {% else %}
+    <h1 class="titulo titulo-pag">Blog <span class="sr">,</span>page {{ paginator.page }}</h1>
+    <p class="topo-lead">Older posts, {{ paginator.page }} of {{ paginator.total_pages }}.</p>
+    {% endif %}
+</header>
+
+<section class="faixa f-branco" aria-label="Posts">
+    <ol class="lista">
+        {% for post in paginator.posts %}
+        <li class="item">
+            <time class="item-data" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+            {% if post.description %}
+                <div class="item-resumo"><p>{{ post.description | strip_html | truncatewords: 40 }}</p></div>
+            {% else %}
+                <div class="item-resumo"><p>{{ post.excerpt | strip_html | normalize_whitespace | truncatewords: 40 }}</p></div>
+            {% endif %}
+            {% if post.categories.size > 0 %}
+            <ul class="tags" aria-label="Categories">
+                {% for c in post.categories limit: 4 %}<li>{{ c }}</li>{% endfor %}
+            </ul>
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ol>
+
+    <nav class="paginacao" aria-label="Pages">
+        {% if paginator.previous_page %}
+            <a class="btn btn-tinta" href="{{ paginator.previous_page_path | relative_url }}" rel="prev">← Newer</a>
+        {% else %}
+            <span class="btn vazio" aria-hidden="true">← Newer</span>
+        {% endif %}
+        <span class="paginacao-n">Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
+        {% if paginator.next_page %}
+            <a class="btn btn-tinta" href="{{ paginator.next_page_path | relative_url }}" rel="next">Older →</a>
+        {% else %}
+            <span class="btn vazio" aria-hidden="true">Older →</span>
+        {% endif %}
+    </nav>
+</section>

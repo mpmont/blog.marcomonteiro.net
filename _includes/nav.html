@@ -1,25 +1,28 @@
-<header>
-    <h1><a href="https://blog.marcomonteiro.net">$blog++</a></h1>
-    <nav class="main">
-        <h1 class="mobile"><a href="https://blog.marcomonteiro.net">$blog++</a></h1>
-        <span class="mobile-trigger">
-            <a class="navicon-button x">
-                <div class="navicon"></div>
-            </a>
-        </span>
+<a class="marca" href="{{ '/' | relative_url }}" aria-label="Marco Monteiro, blog home"><span class="longo">Marco Monteiro<span>&nbsp;/&nbsp;</span></span>Blog</a>
+<nav class="nav" aria-label="Main">
+    <div class="nav-barra">
+        <!-- popover nativo: abre, fecha com Esc e com clique fora, sem JavaScript -->
+        <button class="menu-btn" type="button" popovertarget="menu" aria-controls="menu">
+            <span class="menu-ico" aria-hidden="true"><span></span><span></span><span></span></span>
+            Menu
+        </button>
+    </div>
+    <div class="menu" id="menu" popover>
+        <div class="menu-barra">
+            <a class="menu-marca" href="{{ '/' | relative_url }}">Blog</a>
+            <button class="menu-fechar" type="button" popovertarget="menu" popovertargetaction="hide">Close</button>
+        </div>
         <ul>
             {% for item in site.data.nav.list %}
-                {% if item.target %}
-                    <li><a href="#!" onclick="openLink('{{site.baseurl}}/{{item.url}}')">{{item.title}}</a></li>
+                {% if item.ext %}
+                    <li><a href="{{ item.url }}">{{ item.title }}<span class="ext" aria-hidden="true"> ↗</span></a></li>
                 {% else %}
-                   <li><a href="{{site.baseurl}}/{{item.url}}">{{item.title}}</a></li>
+                    {% assign atual = false %}
+                    {% if item.url == '/' and page.layout == 'home' %}{% assign atual = true %}{% endif %}
+                    {% if item.url != '/' and page.url == item.url %}{% assign atual = true %}{% endif %}
+                    <li><a href="{{ item.url | relative_url }}"{% if atual %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
                 {% endif %}
             {% endfor %}
-            <li><a target="_blank" href="https://marcomonteiro.net">&bull; Website</a></li>
-            <li><a href="javascript:void(0)" id="search" class="search ir" title="Search">&bull; <i class="icon-search"></i> Search</a></li>
-            <div id="searchbar" style="display:none;">
-                <iframe src="https://duckduckgo.com/search.html?site=blog.marcomonteiro.net&prefill=Search" style="overflow:hidden;margin:0;padding:0;width:408px;height:40px;" frameborder="0"></iframe>
-            </div>
         </ul>
-    </nav>
-</header>
+    </div>
+</nav>
