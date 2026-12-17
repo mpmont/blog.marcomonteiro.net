@@ -40,7 +40,7 @@ Well let me tell you, I’m loving this template system. First there’s the nam
 	@endif
 
 	@foreach ($comments as $comment)
-		The comment body is {{ $comment->body }}.
+		The comment body is {% raw %}{{ $comment->body }}{% endraw %}.
 	@endforeach
 
 No messy views for you!

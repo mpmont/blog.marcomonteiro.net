@@ -6,6 +6,7 @@ tag: Git,Version-control
 description: Over the last month I blogged about a lot of stuff that is related to code versioning in one way or another. I think it’s clear by now that the
 author: Marco Monteiro
 categories: [Git,Version-control]
+redirect_from: /post/nothing-to-do-this-weekend-try-git.html
 ---
 
 Over the last month I blogged about a lot of stuff that is related to code versioning in one way or another. I think it’s clear by now that the best tool out there for that is Git (this is just my humble opinion).

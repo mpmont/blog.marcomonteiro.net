@@ -61,12 +61,6 @@ Install the thing first:
 		-e, --execute TEXT            Execute command and quit.
 		--help                        Show this message and exit.
 
-
-![Example](https://raw.githubusercontent.com/dbcli/mycli/master/screenshots/tables.png)
-
-![Example 2](https://raw.githubusercontent.com/dbcli/mycli/master/screenshots/main.gif)
-
-
 **Features**
 
 [mycli](http://www.mycli.net/) is written using [prompt_toolkit](https://github.com/jonathanslenders/python-prompt-toolkit/).

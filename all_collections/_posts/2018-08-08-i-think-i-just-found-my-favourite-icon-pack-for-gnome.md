@@ -12,8 +12,6 @@ Presenting [Flat Remix](https://github.com/daniruiz/flat-remix). Flat remix is a
 
 <!--more-->
 
-![Flat remix](https://raw.githubusercontent.com/daniruiz/Flat-Remix/master/preview.png)
-
 Flat Remix icon theme is available in three variants:
 
 1. Flat Remix - main icon theme

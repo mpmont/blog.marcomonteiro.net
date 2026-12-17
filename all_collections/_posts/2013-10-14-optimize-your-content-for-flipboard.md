@@ -28,7 +28,7 @@ Here's a list of classes that you can add to your markup to make it happen.
 
 Simple example for date using wardrobe:
 
-	<div class="date flipboard-date">{{ date("M/d/Y", strtotime($post->publish_date)) }}</div>
+	<div class="date flipboard-date">{% raw %}{{ date("M/d/Y", strtotime($post->publish_date)) }}{% endraw %}</div>
 
 This way you can control a bit more on what content should be displayed on Flipboard.
 

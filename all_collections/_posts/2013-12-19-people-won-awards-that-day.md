@@ -21,11 +21,6 @@ Well, guess what? I was one of those cases. Well at least I think I was. Some ma
 Apparently everyone on my team (or almost everyone) already knew that I was going to win (I know right? Bunch of assholes).
 
 The award I won was the "revelation award". It means that I (allegedly) stood out somehow. It's good to know that the company is appreciating my work. But I wouldn't be doing my work if it wasn't for this people.
-
-![Monsters and Company Team](https://dl.dropboxusercontent.com/u/404972/blog/team.jpg)
-
-<small><center>From left to right: Xico; Tânia; Sílvia; Mena; Lili; Asshole; Inês; Joel</center></small>
-
 That's right, this is the team I work with, and since I work with them everyday, I think it's safe to say that this award was only a product of a team effort.
 
 I know my acceptance speech wasn't perfect, basically it went like this:
@@ -38,8 +33,3 @@ I don't even know what that means in binary, but I thought it was funny at the t
 Now that I put some thought into it (and I'm not drunk) I can say this:
 
 > Thank you Grupo CH (the company). It's been a great year working with you. I want to thank my team, not just for their everyday work, but specially for being more than just co-workers. You're all friends of mine and I'm a better person because I had the pleasure to meet you.
-
-![the award](https://dl.dropboxusercontent.com/u/404972/blog/award.jpg)
-
-<small><center>Errrrrr about that!</center></small>
-

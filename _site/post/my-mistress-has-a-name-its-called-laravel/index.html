@@ -68,13 +68,6 @@
                 
             
                 
-                    
-                    
-                    
-                    <li><a href="/about.html">About</a></li>
-                
-            
-                
                     <li><a href="https://marcomonteiro.net/en/">Website<span class="ext" aria-hidden="true"> ↗</span></a></li>
                 
             
@@ -138,7 +131,7 @@ Laravel is a clean and classy framework for PHP web development. Freeing you fro
 @endif
 
 @foreach ($comments as $comment)
-	The comment body is .
+	The comment body is {{ $comment-&gt;body }}.
 @endforeach
 </code></pre></div></div>
 
@@ -173,7 +166,7 @@ Laravel is a clean and classy framework for PHP web development. Freeing you fro
 <nav class="faixa f-menta" aria-label="More posts">
     <div class="vizinhos">
         
-        <a class="vizinho" href="/post/nothing-to-do-this-weekend-try-git" rel="next">
+        <a class="vizinho" href="/post/nothing-to-do-this-weekend-try-git/" rel="next">
             <span>← Newer post</span>
             <strong>Nothing to do this weekend? Try Git.</strong>
         </a>

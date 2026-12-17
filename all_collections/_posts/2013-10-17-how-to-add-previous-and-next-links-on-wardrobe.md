@@ -85,10 +85,10 @@ Now you just need to add that navigation links to your layout. I added mine to m
 	<nav class="other_posts">
 		<ul>
 			@if($next)
-				<li id="next"><a href="{{ url('post/'.$next->slug) }}" rel="prev">{{ $next->title }} </a></li>
+				<li id="next"><a href="{% raw %}{{ url('post/'.$next->slug) }}{% endraw %}" rel="prev">{% raw %}{{ $next->title }}{% endraw %} </a></li>
 			@endif
 			@if($prev)
-				<li id="previous"><a href="{{ url('post/'.$prev->slug) }}" rel="next">{{ $prev->title }}</a></li>
+				<li id="previous"><a href="{% raw %}{{ url('post/'.$prev->slug) }}{% endraw %}" rel="next">{% raw %}{{ $prev->title }}{% endraw %}</a></li>
 			@endif
 		</ul>
 	</nav>

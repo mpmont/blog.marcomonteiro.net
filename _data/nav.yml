@@ -4,8 +4,6 @@ list:
     url: /
   - title: Search
     url: /search/
-  - title: About
-    url: /about.html
   - title: Website
     url: https://marcomonteiro.net/en/
     ext: true

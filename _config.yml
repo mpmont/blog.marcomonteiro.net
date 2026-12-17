@@ -33,6 +33,7 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-redirect-from
 
 paginate_path: "/page:num/"
 paginate: 15

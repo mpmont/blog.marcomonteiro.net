@@ -14,9 +14,6 @@ This is probably one of the best things about working on the web development fie
 
 <!--more-->
 
-![Lerning something](https://dl.dropboxusercontent.com/u/404972/blog/intern.png)
-
-
 He's the thing that I'll never understand, some people don't like to be around others that clearly know more than they do about the subject. They feel rejected or inferior. I tell you what, if someday I'll happen to take on a job where I'm the moron, and I'm the person that knows less about the stuff we're working on, man I'll be so happy (i'll be sad if after a year i'm still the moron). Imagine learning something new everyday without even having to look for it. Just in your normal day job, talking with your peers.
 
 Just be happy that you're learning or have someone to learn from everyday.

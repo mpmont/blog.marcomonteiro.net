@@ -37,8 +37,6 @@ The other problem we had was how we communicated at the office. We used to use f
 
 This is something that I still plan on getting better during this quarantine time. I think I'm able to make things work way better with gitlab, docker and our production servers. If you don't know what I'm talking about you can read more about it <a href="https://about.gitlab.com/stages-devops-lifecycle/continuous-integration/">here</a>.
 
-![CI — Gitlab](https://about.gitlab.com/images/ci/ci-cd-test-deploy-illustration_2x.png)
-
 Was everything great with this change into a completly remote work environment? No, far from it. The lack of personal relationships at the office, the solitude of being inside 24/7 and time management were a big problem at first. When it started I worked way more at home than I did at the office, mostly because I worked since I woke up until I went to bed.
 
 These days I try to do my normal schedule and work 9 to 5 even though I'm still in front of the computer most of the time.

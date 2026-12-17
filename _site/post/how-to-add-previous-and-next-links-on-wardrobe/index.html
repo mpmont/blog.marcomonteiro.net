@@ -68,13 +68,6 @@
                 
             
                 
-                    
-                    
-                    
-                    <li><a href="/about.html">About</a></li>
-                
-            
-                
                     <li><a href="https://marcomonteiro.net/en/">Website<span class="ext" aria-hidden="true"> ↗</span></a></li>
                 
             
@@ -186,10 +179,10 @@ public function getPreview($id)
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&lt;nav class="other_posts"&gt;
 	&lt;ul&gt;
 		@if($next)
-			&lt;li id="next"&gt;&lt;a href="" rel="prev"&gt; &lt;/a&gt;&lt;/li&gt;
+			&lt;li id="next"&gt;&lt;a href="{{ url('post/'.$next-&gt;slug) }}" rel="prev"&gt;{{ $next-&gt;title }} &lt;/a&gt;&lt;/li&gt;
 		@endif
 		@if($prev)
-			&lt;li id="previous"&gt;&lt;a href="" rel="next"&gt;&lt;/a&gt;&lt;/li&gt;
+			&lt;li id="previous"&gt;&lt;a href="{{ url('post/'.$prev-&gt;slug) }}" rel="next"&gt;{{ $prev-&gt;title }}&lt;/a&gt;&lt;/li&gt;
 		@endif
 	&lt;/ul&gt;
 &lt;/nav&gt;

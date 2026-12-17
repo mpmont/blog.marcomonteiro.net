@@ -26,8 +26,4 @@ My main concern was always stability, I always felt like Arch was mostly the bet
 
 Here's what's actually happening:
 
-<center>
-   <img style="display: inline-table;" src="https://manjaro.org/img/features/repositories.png">
-</center>
-
 My plan is to open my laptop everyday, update the system everytime there's updates and see if during that month everything stays normal. After that month I'll see if I like it better than the Debian based distros I've been using and see if I change or not.

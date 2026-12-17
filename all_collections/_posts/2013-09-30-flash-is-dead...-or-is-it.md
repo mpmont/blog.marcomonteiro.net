@@ -38,11 +38,6 @@ Problem is that we as developers, need to make money. Sometimes, our bosses are 
 So we have to do these things. We have to animate all the elements and we're seeing these websites everyday.
 
 Just look at those trends on [Awwwards](http://www.awwwards.com/).
-
-![awwwards](https://dl.dropboxusercontent.com/u/404972/blog/awwwards.png)
-
-<small><center>September 30, 2013</center></small>
-
 Now look at the first website on the that list [Hello Monday](http://hellomonday.com/).
 
 It has everything a flash website used to have.

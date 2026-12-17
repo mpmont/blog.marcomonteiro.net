@@ -26,9 +26,4 @@ I don't see any other way. So the next time you're about to take a new job, you 
 *Am I capable of doing this? Do I have the human resources to manage such project?*
 
 If you don't, you have to go with the last option and abandon the project. You will certainly going to screw it up. The client will not like to work with you, and you will end up losing money.
-
-![No work](https://dl.dropboxusercontent.com/u/404972/blog/no-work.jpg)
-
-<small><center>There's always stuff to do when you don't have enough work</center></small>
-
 Always remember, even if you're having problems getting work there's always better stuff to do than losing money. Losing money is never an option, and that's what you're doing when you try to take over a project that you can't manage.

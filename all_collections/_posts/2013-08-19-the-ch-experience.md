@@ -25,26 +25,10 @@ Got the job. Moved to another city and within a week I was working for a company
 > Well I guess my two requirements went out the window then.
 
 I was afraid at the time. My main concerns were that the group was just "too corporate" for me and I wouldn't like it. Because you know, I like to wear shorts and ironic t-shirts to work.
-
-
-![Grupo CH](https://dl.dropboxusercontent.com/u/404972/blog/grupo-ch.jpg)
-
-<center><small>This is CH in all its glory</small></center>
-
 All of that disappeared when I started working inside that little corner of the building they call *Monstros e companhia* (monsters & cia - The company I'm working for in the group). I love it there. We work hard, but we still find a way to have a good time.
 
 We live in our own world there. That's the best description I find for my work environment. We are a young and small team of 7-10 people that work mostly for small clients and for the other companies inside our group.
-
-![Monstros & CIA](https://dl.dropboxusercontent.com/u/404972/blog/monstros.jpg)
-
-<center><small>The team</small></center>
-
 The work stuff is going great. I like what, and how I'm doing things. I live close to the office so I don't spend much time in commutes. I even have time to work on side projects like my blog and freelance stuff. But most of all, I have time to enjoy my new home.
-
-![My home view](https://dl.dropboxusercontent.com/u/404972/blog/home-view.jpg)
-
-<center><small>The view from the balcony of my new place</small></center>
-
 I get to experiment a lot since I mainly work on my projects alone. So I can choose what tools I'll be using for a specific task, which is great!
 
 What can I say? The past 6 months have been great. Lots of new friends and experiences.
